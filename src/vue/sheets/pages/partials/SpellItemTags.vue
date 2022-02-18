@@ -1,10 +1,10 @@
 <template>
   <ul
     v-if="tags.length"
-    class="u-flex u-gap-xs u-list-style-none u-m-0 u-p-0 u-text-xxs"
+    class="u-flex u-flex-wrap u-gap-xs u-list-style-none u-m-0 u-p-0 u-text-xxs"
   >
     <span v-for="tag in tags" :key="tag" class="a5e-tag a5e-tag--tight">
-      {{ localize(tag) }}
+      {{ tag }}
     </span>
   </ul>
 </template>
@@ -18,13 +18,15 @@ export default {
     const actor = inject("actor");
 
     const tags = computed(() => {
+      const config = CONFIG.A5E;
       const item = actor.items.get(props.item._id);
-      const spellLevel = parseInt(item.data.data.level, 10);
-      const rangeCategory = item.data.data.range.category;
+      const itemData = item.data.data;
+      const spellLevel = parseInt(itemData.level, 10);
+      const rangeCategory = itemData.range.category;
 
-      const tagList = Object.entries(CONFIG.A5E.spellComponents).reduce(
+      const tagList = Object.entries(config.spellComponents).reduce(
         (acc, [key, value]) => {
-          if (item.data.data.components[key]) {
+          if (itemData.components[key]) {
             acc.push(game.i18n.localize(`${value}Abbr`));
           }
 
@@ -33,38 +35,34 @@ export default {
         []
       );
 
-      if (item.data.data.concentration) {
+      if (itemData.concentration) {
         tagList.push(game.i18n.localize("A5E.SpellConcentrationAbbr"));
       }
 
-      if (spellLevel && item.data.data.ritual) {
+      if (spellLevel && itemData.ritual) {
         tagList.push(game.i18n.localize("A5E.SpellRitualAbbr"));
       }
 
       if (rangeCategory && rangeCategory !== "null") {
         if (rangeCategory === "other") {
           tagList.push(
-            `${game.i18n.localize("A5E.ItemRange")} - ${
-              item.data.data.range.custom
-            }`
+            `${game.i18n.localize("A5E.ItemRange")} - ${itemData.range.custom}`
           );
         } else {
           const rangeComponents = [game.i18n.localize("A5E.ItemRange"), "-"];
 
           const rangeDescriptor = game.i18n.localize(
-            CONFIG.A5E.rangeDescriptors[rangeCategory]
+            config.rangeDescriptors[rangeCategory]
           );
 
           rangeComponents.push(rangeDescriptor);
 
           if (
-            CONFIG.A5E.rangeValues[rangeCategory] &&
-            CONFIG.A5E.rangeValues[rangeCategory] !==
-              CONFIG.A5E.rangeDescriptors[rangeCategory]
+            config.rangeValues[rangeCategory] &&
+            config.rangeValues[rangeCategory] !==
+              config.rangeDescriptors[rangeCategory]
           ) {
-            rangeComponents.push(
-              `(${CONFIG.A5E.rangeValues[rangeCategory]} ft.)`
-            );
+            rangeComponents.push(`(${config.rangeValues[rangeCategory]} ft.)`);
           }
 
           tagList.push(rangeComponents.join(" "));
@@ -75,7 +73,6 @@ export default {
     });
 
     return {
-      localize: (key) => game.i18n.localize(key),
       tags,
     };
   },
