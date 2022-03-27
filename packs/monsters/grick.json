@@ -462,16 +462,14 @@
       "conditionImmunities": [],
       "damageImmunities": [],
       "damageResistances": [
-        "bludgeoning",
-        "piercing",
-        "slashing"
+        "Damage from non-magical weapons"
       ],
       "damageVulnerabilities": []
     }
   },
   "token": {
     "name": "Grick",
-    "img": "tokenizer/npc-images/grick.Token.webp?1648166933017",
+    "img": "icons/svg/mystery-man.svg",
     "displayName": 0,
     "actorLink": false,
     "width": 1,
@@ -505,7 +503,8 @@
       "darkness": {
         "min": 0,
         "max": 1
-      }
+      },
+      "color": null
     },
     "disposition": -1,
     "displayBars": 0,
@@ -513,10 +512,11 @@
       "attribute": "attributes.hp"
     },
     "bar2": {
-      "attribute": null
+      "attribute": ""
     },
     "flags": {},
-    "randomImg": false
+    "randomImg": false,
+    "tint": null
   },
   "items": [
     {
