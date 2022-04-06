@@ -1,7 +1,7 @@
 {
-  "name": "Young Red Dragon ZOmbie",
+  "name": "Young Red Dragon Zombie",
   "type": "npc",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "systems/a5e/assets/dragon-lich.webp",
   "data": {
     "abilities": {
       "str": {
@@ -370,8 +370,8 @@
           "total": 0
         },
         "d10": {
-          "current": 0,
-          "total": 0
+          "current": 17,
+          "total": 17
         },
         "d12": {
           "current": 0,
@@ -434,7 +434,7 @@
     "proficiencies": {
       "armor": [],
       "languages": [
-        "understands Common and Draconic but can’t speak"
+        "Understands Common and Draconic but can’t speak"
       ],
       "tools": [],
       "weapons": []
@@ -461,15 +461,21 @@
     },
     "traits": {
       "size": "lg",
-      "conditionImmunities": [],
-      "damageImmunities": [],
+      "conditionImmunities": [
+        "fatigue",
+        "poisoned"
+      ],
+      "damageImmunities": [
+        "fire",
+        "poison"
+      ],
       "damageResistances": [],
       "damageVulnerabilities": []
     }
   },
   "token": {
-    "name": "Young Red Dragon ZOmbie",
-    "img": "icons/svg/mystery-man.svg",
+    "name": "Young Red Dragon Zombie",
+    "img": "systems/a5e/assets/dragon-lich.webp",
     "displayName": 0,
     "actorLink": false,
     "width": 2,
@@ -503,7 +509,8 @@
       "darkness": {
         "min": 0,
         "max": 1
-      }
+      },
+      "color": null
     },
     "disposition": -1,
     "displayBars": 0,
@@ -511,10 +518,11 @@
       "attribute": "attributes.hp"
     },
     "bar2": {
-      "attribute": null
+      "attribute": ""
     },
     "flags": {},
-    "randomImg": false
+    "randomImg": false,
+    "tint": null
   },
   "items": [
     {
@@ -698,7 +706,7 @@
       },
       "effects": [],
       "folder": null,
-      "sort": 0,
+      "sort": -25000,
       "permission": {
         "default": 0,
         "L6CZ1nwwmPZYVdIN": 3
@@ -774,7 +782,7 @@
       },
       "effects": [],
       "folder": null,
-      "sort": 0,
+      "sort": -100000,
       "permission": {
         "default": 0,
         "L6CZ1nwwmPZYVdIN": 3
@@ -844,7 +852,7 @@
       },
       "effects": [],
       "folder": null,
-      "sort": 0,
+      "sort": -50000,
       "permission": {
         "default": 0,
         "L6CZ1nwwmPZYVdIN": 3
@@ -924,7 +932,7 @@
       },
       "effects": [],
       "folder": null,
-      "sort": 0,
+      "sort": -37500,
       "permission": {
         "default": 0,
         "L6CZ1nwwmPZYVdIN": 3
@@ -942,10 +950,13 @@
       "sheetIsLocked": true
     },
     "exportSource": {
-      "world": "a5e-rend",
+      "world": "lu-a5e",
       "system": "a5e",
       "coreVersion": "9.255",
       "systemVersion": "0.5.5"
+    },
+    "core": {
+      "sourceId": "Compendium.a5e.a5e-monsters.usy321nl3mni4pr6"
     }
   }
 }
