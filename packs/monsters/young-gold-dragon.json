@@ -1,5 +1,5 @@
 {
-  "name": "Young Gold Dragon",
+  "name": "systems/a5e/assets/gold-dragon.webp",
   "type": "npc",
   "img": "icons/svg/mystery-man.svg",
   "data": {
@@ -471,7 +471,7 @@
     }
   },
   "token": {
-    "name": "Gold Dragon Wyrmling",
+    "name": "systems/a5e/assets/gold-dragon.webp",
     "img": "icons/svg/mystery-man.svg",
     "displayName": 0,
     "actorLink": false,
