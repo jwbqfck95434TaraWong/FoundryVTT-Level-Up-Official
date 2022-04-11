@@ -1,0 +1,82 @@
+{
+  "name": "Expeditious Retreat",
+  "type": "spell",
+  "img": "icons/skills/movement/feet-winged-boots-brown.webp",
+  "data": {
+    "ability": "",
+    "actionOptions": [],
+    "activation": {
+      "cost": 1,
+      "type": "bonus action",
+      "reactionTrigger": ""
+    },
+    "attack": {
+      "bonus": "",
+      "critThreshold": 20,
+      "type": ""
+    },
+    "area": {
+      "shape": "",
+      "size": ""
+    },
+    "check": {
+      "ability": "str"
+    },
+    "damage": [
+      {}
+    ],
+    "description": "<p>Until the spell ends, you're able to move with incredible speed. When you cast the spell and as a bonus action on subsequent turns, you can take the Dash action.</p><p><strong><em>Cast at Higher Levels.</em></strong> Your Speed increases by 10 feet for each slot level above 1st.</p>",
+    "duration": {
+      "unit": "minute",
+      "value": "10"
+    },
+    "healing": [],
+    "proficient": true,
+    "range": {
+      "category": "self",
+      "custom": ""
+    },
+    "save": {
+      "dc": "",
+      "onSave": "",
+      "targetAbility": ""
+    },
+    "source": "",
+    "target": {
+      "quantity": "",
+      "type": "self"
+    },
+    "uses": {
+      "value": null,
+      "max": "",
+      "per": null
+    },
+    "components": {
+      "vocalized": true,
+      "seen": true,
+      "material": false
+    },
+    "concentration": true,
+    "level": 1,
+    "materials": "",
+    "materialsConsumed": false,
+    "prepared": false,
+    "ritual": false,
+    "schools": {
+      "primary": "transmutation",
+      "secondary": [
+        "arcane",
+        "movement"
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {
+    "exportSource": {
+      "world": "lu-a5e",
+      "system": "a5e",
+      "coreVersion": "9.266",
+      "systemVersion": "0.5.5"
+    }
+  }
+}

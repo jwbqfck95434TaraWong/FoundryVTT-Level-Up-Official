@@ -1,0 +1,82 @@
+{
+  "name": "False Life",
+  "type": "spell",
+  "img": "icons/magic/death/hand-undead-skeleton-fire-green.webp",
+  "data": {
+    "ability": "",
+    "actionOptions": [],
+    "activation": {
+      "cost": 1,
+      "type": "action",
+      "reactionTrigger": ""
+    },
+    "attack": {
+      "bonus": "",
+      "critThreshold": 20,
+      "type": ""
+    },
+    "area": {
+      "shape": "",
+      "size": ""
+    },
+    "check": {
+      "ability": "str"
+    },
+    "damage": [
+      {}
+    ],
+    "description": "<p>You are bolstered with fell energies resembling life, gaining 1d4+4 temporary hit points that last until the spell ends.</p><p><strong><em>Cast at Higher Levels.</em></strong> Gain an additional 5 temporary hit points for each slot level above 1st.</p>",
+    "duration": {
+      "unit": "hour",
+      "value": "1"
+    },
+    "healing": [],
+    "proficient": true,
+    "range": {
+      "category": "self",
+      "custom": ""
+    },
+    "save": {
+      "dc": "",
+      "onSave": "",
+      "targetAbility": ""
+    },
+    "source": "",
+    "target": {
+      "quantity": "",
+      "type": "self"
+    },
+    "uses": {
+      "value": null,
+      "max": "",
+      "per": null
+    },
+    "components": {
+      "vocalized": true,
+      "seen": true,
+      "material": true
+    },
+    "concentration": false,
+    "level": 1,
+    "materials": "alcohol or distilled spirits",
+    "materialsConsumed": false,
+    "prepared": false,
+    "ritual": false,
+    "schools": {
+      "primary": "necromancy",
+      "secondary": [
+        "arcane",
+        "enhancement"
+      ]
+    }
+  },
+  "effects": [],
+  "flags": {
+    "exportSource": {
+      "world": "lu-a5e",
+      "system": "a5e",
+      "coreVersion": "9.266",
+      "systemVersion": "0.5.5"
+    }
+  }
+}
