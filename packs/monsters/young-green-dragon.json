@@ -1104,10 +1104,9 @@
         },
         "healing": [],
         "proficient": true,
-        "range": {
-          "category": "short",
-          "custom": ""
-        },
+        "range": [
+          "short"
+        ],
         "save": {
           "dc": "",
           "onSave": "",
@@ -1192,10 +1191,9 @@
         },
         "healing": [],
         "proficient": true,
-        "range": {
-          "category": "touch",
-          "custom": ""
-        },
+        "range": [
+          "touch"
+        ],
         "save": {
           "dc": "",
           "onSave": "",
