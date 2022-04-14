@@ -380,6 +380,10 @@
         "d4": {
           "current": 0,
           "total": 0
+        },
+        "d20": {
+          "current": 0,
+          "total": 0
         }
       },
       "initiative": {
@@ -579,7 +583,7 @@
       },
       "effects": [],
       "folder": null,
-      "sort": 0,
+      "sort": 84375,
       "permission": {
         "default": 0,
         "VMSZNizx1N7Lmk0A": 3
@@ -639,7 +643,7 @@
       },
       "effects": [],
       "folder": null,
-      "sort": 0,
+      "sort": 100000,
       "permission": {
         "default": 0,
         "VMSZNizx1N7Lmk0A": 3
@@ -701,7 +705,7 @@
       },
       "effects": [],
       "folder": null,
-      "sort": 0,
+      "sort": 50000,
       "permission": {
         "default": 0,
         "VMSZNizx1N7Lmk0A": 3
@@ -734,7 +738,7 @@
           "ability": "str"
         },
         "damage": [],
-        "description": "<p>The dragon’s spellcasting ability is Charisma (save DC 22). It can innately cast the following spells, requiring no material components.&nbsp;</p><p></p><p>&nbsp; &nbsp;3/day each:&nbsp;<em>calm emotions</em>, <em>charm person, mass suggestion</em>, <em>modify memory</em></p><p style=\"text-align: start\">&nbsp; &nbsp;1/day:<em>&nbsp;plane shift</em>, <em>project image</em></p><p><br></p>",
+        "description": "<p>The dragon’s spellcasting ability is Charisma (save DC 22). It can innately cast the following spells, requiring no material components.</p><p>3/day each:&nbsp;<em>calm emotions</em>, <em>charm person, mass suggestion</em>, <em>modify memory</em></p><p>1/day:<em>&nbsp;plane shift</em>, <em>project image</em></p><p><br></p>",
         "duration": {
           "unit": "",
           "value": ""
@@ -761,7 +765,7 @@
       },
       "effects": [],
       "folder": null,
-      "sort": 0,
+      "sort": 75000,
       "permission": {
         "default": 0,
         "VMSZNizx1N7Lmk0A": 3
@@ -821,7 +825,7 @@
       },
       "effects": [],
       "folder": null,
-      "sort": 0,
+      "sort": 87500,
       "permission": {
         "default": 0,
         "VMSZNizx1N7Lmk0A": 3
@@ -895,11 +899,11 @@
           "max": "",
           "per": null
         },
-        "featureType": ""
+        "featureType": "naturalWeapon"
       },
       "effects": [],
       "folder": null,
-      "sort": 0,
+      "sort": 500000,
       "permission": {
         "default": 0,
         "VMSZNizx1N7Lmk0A": 3
@@ -967,11 +971,11 @@
           "max": "",
           "per": null
         },
-        "featureType": ""
+        "featureType": "naturalWeapon"
       },
       "effects": [],
       "folder": null,
-      "sort": 0,
+      "sort": 600000,
       "permission": {
         "default": 0,
         "VMSZNizx1N7Lmk0A": 3
@@ -1043,7 +1047,7 @@
       },
       "effects": [],
       "folder": null,
-      "sort": 0,
+      "sort": 800000,
       "permission": {
         "default": 0,
         "VMSZNizx1N7Lmk0A": 3
@@ -1111,11 +1115,11 @@
           "max": "",
           "per": null
         },
-        "featureType": ""
+        "featureType": "naturalWeapon"
       },
       "effects": [],
       "folder": null,
-      "sort": 0,
+      "sort": 900000,
       "permission": {
         "default": 0,
         "VMSZNizx1N7Lmk0A": 3
@@ -1239,7 +1243,7 @@
       },
       "effects": [],
       "folder": null,
-      "sort": 0,
+      "sort": 81250,
       "permission": {
         "default": 0,
         "VMSZNizx1N7Lmk0A": 3
@@ -1248,7 +1252,7 @@
     },
     {
       "_id": "cYR1G6A2LcyThuwV",
-      "name": "Charm (Legendary)",
+      "name": "Charm",
       "type": "feature",
       "img": "icons/svg/item-bag.svg",
       "data": {
@@ -1299,11 +1303,11 @@
           "max": "",
           "per": null
         },
-        "featureType": ""
+        "featureType": "legendaryAction"
       },
       "effects": [],
       "folder": null,
-      "sort": 0,
+      "sort": 25000,
       "permission": {
         "default": 0,
         "VMSZNizx1N7Lmk0A": 3
@@ -1312,7 +1316,7 @@
     },
     {
       "_id": "XcGwlqnF3Qay6tTM",
-      "name": "Stupefy (Legendary)",
+      "name": "Stupefy",
       "type": "feature",
       "img": "icons/svg/item-bag.svg",
       "data": {
@@ -1363,11 +1367,11 @@
           "max": null,
           "per": ""
         },
-        "featureType": ""
+        "featureType": "legendaryAction"
       },
       "effects": [],
       "folder": null,
-      "sort": 0,
+      "sort": 1300000,
       "permission": {
         "default": 0,
         "VMSZNizx1N7Lmk0A": 3
@@ -1376,7 +1380,7 @@
     },
     {
       "_id": "QOSErrIn4j40d0Qz",
-      "name": "Psionic Wave (Legendary)",
+      "name": "Psionic Wave",
       "type": "feature",
       "img": "icons/svg/item-bag.svg",
       "data": {
@@ -1435,11 +1439,11 @@
           "max": "",
           "per": null
         },
-        "featureType": ""
+        "featureType": "legendaryAction"
       },
       "effects": [],
       "folder": null,
-      "sort": 0,
+      "sort": 700000,
       "permission": {
         "default": 0,
         "VMSZNizx1N7Lmk0A": 3
@@ -1448,7 +1452,7 @@
     },
     {
       "_id": "Qgmm4PfyOt7oKhJc",
-      "name": "Captivating Harmonics (Legendary)",
+      "name": "Captivating Harmonics",
       "type": "feature",
       "img": "icons/svg/item-bag.svg",
       "data": {
@@ -1499,11 +1503,11 @@
           "max": 1,
           "per": "day"
         },
-        "featureType": ""
+        "featureType": "legendaryAction"
       },
       "effects": [],
       "folder": null,
-      "sort": 0,
+      "sort": 1400000,
       "permission": {
         "default": 0,
         "VMSZNizx1N7Lmk0A": 3
@@ -1517,10 +1521,13 @@
       "sourceId": "Actor.KIcwqYkAIa1tfKfT"
     },
     "exportSource": {
-      "world": "holdencoast",
+      "world": "lu-a5e",
       "system": "a5e",
-      "coreVersion": "9.255",
-      "systemVersion": "0.5.5"
+      "coreVersion": "9.266",
+      "systemVersion": "0.6.0"
+    },
+    "a5e": {
+      "sheetIsLocked": true
     }
   }
 }

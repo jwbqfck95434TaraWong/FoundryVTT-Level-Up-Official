@@ -380,6 +380,10 @@
         "d4": {
           "current": 0,
           "total": 0
+        },
+        "d20": {
+          "current": 0,
+          "total": 0
         }
       },
       "initiative": {
@@ -402,7 +406,7 @@
       "inspiration": false,
       "fatigue": 0,
       "strife": 0,
-      "spellcasting": "int"
+      "spellcasting": "cha"
     },
     "bonuses": {
       "abilities": {
@@ -413,7 +417,7 @@
       "maneuverDC": "",
       "spell": {
         "attack": "",
-        "dc": "1"
+        "dc": ""
       }
     },
     "currency": {
@@ -650,359 +654,6 @@
         "eunZYRLVMq93MkmD": 3
       },
       "flags": {}
-    },
-    {
-      "_id": "No47qB43iW0RDYTQ",
-      "name": "Animate Dead",
-      "type": "spell",
-      "img": "icons/svg/item-bag.svg",
-      "data": {
-        "ability": "",
-        "actionOptions": [],
-        "activation": {
-          "cost": 1,
-          "type": "minute",
-          "reactionTrigger": ""
-        },
-        "attack": {
-          "bonus": "",
-          "critThreshold": 20,
-          "type": ""
-        },
-        "area": {
-          "shape": "",
-          "size": ""
-        },
-        "check": {
-          "ability": "str"
-        },
-        "damage": [
-          {}
-        ],
-        "description": "<p>You animate a mortal's remains to become your undead servant.</p><p>If the spell is cast upon bones you create a skeleton, and if cast upon a corpse you choose to create a skeleton or a zombie. The Narrator has the undead's statistics.</p><p>While it is within 60 feet you can use a bonus action to mentally command the undead. When you command multiple undead using this spell, you must give them all the same command. You may decide the action the undead takes and where it moves during its next turn, or you can issue a general command, such as guarding an area. If not given a command, the undead only defends itself. The undead continues to follow a command until its task is complete.</p><p>The undead is under your control for 24 hours, after which it stops obeying any commands. You must cast this spell on the undead before the spell ends to maintain control of it for another 24 hours.</p><p>Casting the spell in this way reasserts control over up to 4 of your previously-animated undead instead of animating a new one.</p><p><strong><em>Cast at Higher Levels.</em></strong> You create or reassert control over 2 additional undead for each slot level above 3rd. When commanding more than 3 undead they make group attack rolls (see page 454 in Chapter 8: Combat).</p>",
-        "duration": {
-          "unit": "instantaneous",
-          "value": ""
-        },
-        "healing": [],
-        "proficient": true,
-        "range": [
-          "touch"
-        ],
-        "save": {
-          "dc": "",
-          "onSave": "",
-          "targetAbility": ""
-        },
-        "source": "",
-        "target": {
-          "quantity": "",
-          "type": "object"
-        },
-        "uses": {
-          "value": null,
-          "max": "",
-          "per": null
-        },
-        "components": {
-          "vocalized": true,
-          "seen": true,
-          "material": true
-        },
-        "concentration": false,
-        "level": 3,
-        "materials": "two copper coins",
-        "materialsConsumed": false,
-        "prepared": false,
-        "ritual": false,
-        "schools": {
-          "primary": "necromancy",
-          "secondary": [
-            "necrotic",
-            "summoning",
-            "undead"
-          ]
-        }
-      },
-      "effects": [],
-      "folder": null,
-      "sort": 0,
-      "permission": {
-        "default": 0,
-        "e27Bay46WUVZ6MlT": 3,
-        "eunZYRLVMq93MkmD": 3
-      },
-      "flags": {
-        "core": {
-          "sourceId": "Compendium.a5e.a5e-spells.EabDZXZoxwmkb8vZ"
-        }
-      }
-    },
-    {
-      "_id": "xPiP7xSR9YiSehJA",
-      "name": "Fog Cloud",
-      "type": "spell",
-      "img": "icons/svg/item-bag.svg",
-      "data": {
-        "ability": "",
-        "actionOptions": [],
-        "activation": {
-          "cost": 1,
-          "type": "action",
-          "reactionTrigger": ""
-        },
-        "attack": {
-          "bonus": "",
-          "critThreshold": 20,
-          "type": ""
-        },
-        "area": {
-          "shape": "",
-          "size": ""
-        },
-        "check": {
-          "ability": "str"
-        },
-        "damage": [
-          {}
-        ],
-        "description": "<p>You create a heavily obscured area of fog. The fog spreads around corners and can be dispersed by a moderate wind (at least 10 miles per hour).</p><p><strong><em>Cast at Higher Levels.</em></strong> The spell's radius increases by 20 feet for each slot level above 1st.</p>",
-        "duration": {
-          "unit": "hour",
-          "value": "1"
-        },
-        "healing": [],
-        "proficient": true,
-        "range": [
-          "long"
-        ],
-        "save": {
-          "dc": "",
-          "onSave": "",
-          "targetAbility": ""
-        },
-        "source": "",
-        "target": {
-          "quantity": "",
-          "type": "area",
-          "shape": "sphere",
-          "size": "20 ft."
-        },
-        "uses": {
-          "value": null,
-          "max": "",
-          "per": null
-        },
-        "components": {
-          "vocalized": true,
-          "seen": true,
-          "material": false
-        },
-        "concentration": true,
-        "level": 1,
-        "materials": "",
-        "materialsConsumed": false,
-        "prepared": false,
-        "ritual": false,
-        "schools": {
-          "primary": "conjuration",
-          "secondary": [
-            "arcane",
-            "obscurement",
-            "weather"
-          ]
-        }
-      },
-      "effects": [],
-      "folder": null,
-      "sort": 0,
-      "permission": {
-        "default": 0,
-        "e27Bay46WUVZ6MlT": 3,
-        "eunZYRLVMq93MkmD": 3
-      },
-      "flags": {
-        "core": {
-          "sourceId": "Compendium.a5e.a5e-spells.BjdqbGfzSYYSc3Hk"
-        }
-      }
-    },
-    {
-      "_id": "pw2LKZhMF1AnGHVk",
-      "name": "Pass Without Trace",
-      "type": "spell",
-      "img": "icons/svg/item-bag.svg",
-      "data": {
-        "ability": "",
-        "actionOptions": [],
-        "activation": {
-          "cost": 1,
-          "type": "action",
-          "reactionTrigger": ""
-        },
-        "attack": {
-          "bonus": "",
-          "critThreshold": 20,
-          "type": ""
-        },
-        "area": {
-          "shape": "",
-          "size": ""
-        },
-        "check": {
-          "ability": "str"
-        },
-        "damage": [
-          {}
-        ],
-        "description": "<p>You and allies within the area gain advantage and an expertise die on Dexterity (Stealth) checks as an aura of secrecy enshrouds you. Creatures in the area leave behind no evidence of their passage.</p>",
-        "duration": {
-          "unit": "hour",
-          "value": "1"
-        },
-        "healing": [],
-        "proficient": true,
-        "range": [
-          "self"
-        ],
-        "save": {
-          "dc": "",
-          "onSave": "",
-          "targetAbility": ""
-        },
-        "source": "",
-        "target": {
-          "quantity": "",
-          "type": "area",
-          "shape": "sphere",
-          "size": "30 ft."
-        },
-        "uses": {
-          "value": null,
-          "max": "",
-          "per": null
-        },
-        "components": {
-          "vocalized": true,
-          "seen": true,
-          "material": true
-        },
-        "concentration": true,
-        "level": 2,
-        "materials": "ashes of mistletoe and spruce",
-        "materialsConsumed": false,
-        "prepared": false,
-        "ritual": false,
-        "schools": {
-          "primary": "abjuration",
-          "secondary": [
-            "nature",
-            "obscurement",
-            "utility"
-          ]
-        }
-      },
-      "effects": [],
-      "folder": null,
-      "sort": 0,
-      "permission": {
-        "default": 0,
-        "e27Bay46WUVZ6MlT": 3,
-        "eunZYRLVMq93MkmD": 3
-      },
-      "flags": {
-        "core": {
-          "sourceId": "Compendium.a5e.a5e-spells.lbs4Rp72mNWnHtST"
-        }
-      }
-    },
-    {
-      "_id": "aBMmATpdrS3kvPxW",
-      "name": "Speak with Dead",
-      "type": "spell",
-      "img": "icons/svg/item-bag.svg",
-      "data": {
-        "ability": "",
-        "actionOptions": [],
-        "activation": {
-          "cost": 1,
-          "type": "action",
-          "reactionTrigger": ""
-        },
-        "attack": {
-          "bonus": "",
-          "critThreshold": 20,
-          "type": ""
-        },
-        "area": {
-          "shape": "",
-          "size": ""
-        },
-        "check": {
-          "ability": "str"
-        },
-        "damage": [
-          {}
-        ],
-        "description": "<p>You call forth the target's memories, animating it enough to answer 5 questions. The corpse's knowledge is limited: it knows only what it knew in life and cannot learn new information or speak about anything that has occurred since its death. It speaks only in the languages it knew, and is under no compulsion to offer a truthful answer if it has reason not to. Answers might be brief, cryptic, or repetitive.</p><p>This spell does not return a departed soul, nor does it have any effect on an undead corpse, or one without a mouth.</p>",
-        "duration": {
-          "unit": "minute",
-          "value": "10"
-        },
-        "healing": [],
-        "proficient": true,
-        "range": [
-          "touch"
-        ],
-        "save": {
-          "dc": "",
-          "onSave": "",
-          "targetAbility": ""
-        },
-        "source": "",
-        "target": {
-          "quantity": "",
-          "type": "other"
-        },
-        "uses": {
-          "value": null,
-          "max": "",
-          "per": null
-        },
-        "components": {
-          "vocalized": true,
-          "seen": true,
-          "material": true
-        },
-        "concentration": false,
-        "level": 3,
-        "materials": "burning incense",
-        "materialsConsumed": false,
-        "prepared": false,
-        "ritual": false,
-        "schools": {
-          "primary": "necromancy",
-          "secondary": [
-            "communication",
-            "divine",
-            "knowledge",
-            "utility"
-          ]
-        }
-      },
-      "effects": [],
-      "folder": null,
-      "sort": 0,
-      "permission": {
-        "default": 0,
-        "e27Bay46WUVZ6MlT": 3,
-        "eunZYRLVMq93MkmD": 3
-      },
-      "flags": {
-        "core": {
-          "sourceId": "Compendium.a5e.a5e-spells.fjULHqweYmth6nKm"
-        }
-      }
     },
     {
       "_id": "6Y1N4HAnCmpDkl3K",
@@ -2143,15 +1794,587 @@
         "eunZYRLVMq93MkmD": 3
       },
       "flags": {}
+    },
+    {
+      "_id": "BL6TNcfkgtaYsDXB",
+      "name": "Fog Cloud",
+      "type": "spell",
+      "img": "icons/magic/air/fog-gas-smoke-blue-gray.webp",
+      "data": {
+        "ability": "",
+        "actionOptions": [],
+        "activation": {
+          "cost": 1,
+          "type": "action",
+          "reactionTrigger": ""
+        },
+        "attack": {
+          "bonus": "",
+          "critThreshold": 20,
+          "type": ""
+        },
+        "area": {
+          "shape": "",
+          "size": ""
+        },
+        "check": {
+          "ability": "str"
+        },
+        "damage": [
+          {}
+        ],
+        "description": "<p>You create a heavily obscured area of fog. The fog spreads around corners and can be dispersed by a moderate wind (at least 10 miles per hour).</p><p><strong><em>Cast at Higher Levels.</em></strong> The spell's radius increases by 20 feet for each slot level above 1st.</p>",
+        "duration": {
+          "unit": "hour",
+          "value": "1"
+        },
+        "healing": [],
+        "proficient": true,
+        "range": [
+          "long"
+        ],
+        "save": {
+          "dc": "",
+          "onSave": "",
+          "targetAbility": ""
+        },
+        "source": "",
+        "target": {
+          "quantity": "",
+          "type": "area",
+          "shape": "sphere",
+          "size": "20 ft."
+        },
+        "uses": {
+          "value": 3,
+          "max": 3,
+          "per": "day"
+        },
+        "components": {
+          "vocalized": true,
+          "seen": true,
+          "material": false
+        },
+        "concentration": true,
+        "level": 1,
+        "materials": "",
+        "materialsConsumed": false,
+        "prepared": false,
+        "ritual": false,
+        "schools": {
+          "primary": "conjuration",
+          "secondary": [
+            "arcane",
+            "obscurement",
+            "weather"
+          ]
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "permission": {
+        "default": 0,
+        "L4gNp7mYB8UoKYzP": 3
+      },
+      "flags": {
+        "exportSource": {
+          "world": "lu-a5e",
+          "system": "a5e",
+          "coreVersion": "9.266",
+          "systemVersion": "0.5.5"
+        },
+        "core": {
+          "sourceId": "Compendium.a5e.a5e-spells.7yah2g1codyoztke"
+        }
+      }
+    },
+    {
+      "_id": "Vzr1osY9jYmvDREd",
+      "name": "Pass Without Trace",
+      "type": "spell",
+      "img": "icons/magic/nature/wolf-paw-glow-orange.webp",
+      "data": {
+        "ability": "",
+        "actionOptions": [],
+        "activation": {
+          "cost": 1,
+          "type": "action",
+          "reactionTrigger": ""
+        },
+        "attack": {
+          "bonus": "",
+          "critThreshold": 20,
+          "type": ""
+        },
+        "area": {
+          "shape": "",
+          "size": ""
+        },
+        "check": {
+          "ability": "str"
+        },
+        "damage": [
+          {}
+        ],
+        "description": "<p>You and allies within the area gain advantage and an expertise die on Dexterity (Stealth) checks as an aura of secrecy enshrouds you. Creatures in the area leave behind no evidence of their passage.</p>",
+        "duration": {
+          "unit": "hour",
+          "value": "1"
+        },
+        "healing": [],
+        "proficient": true,
+        "range": [
+          "self"
+        ],
+        "save": {
+          "dc": "",
+          "onSave": "",
+          "targetAbility": ""
+        },
+        "source": "",
+        "target": {
+          "quantity": "",
+          "type": "area",
+          "shape": "sphere",
+          "size": "30 ft."
+        },
+        "uses": {
+          "value": 3,
+          "max": 3,
+          "per": "day"
+        },
+        "components": {
+          "vocalized": true,
+          "seen": true,
+          "material": true
+        },
+        "concentration": true,
+        "level": 2,
+        "materials": "ashes of mistletoe and spruce",
+        "materialsConsumed": false,
+        "prepared": false,
+        "ritual": false,
+        "schools": {
+          "primary": "abjuration",
+          "secondary": [
+            "nature",
+            "obscurement",
+            "utility"
+          ]
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "permission": {
+        "default": 0,
+        "L4gNp7mYB8UoKYzP": 3
+      },
+      "flags": {
+        "exportSource": {
+          "world": "lu-a5e",
+          "system": "a5e",
+          "coreVersion": "9.266",
+          "systemVersion": "0.5.5"
+        },
+        "core": {
+          "sourceId": "Compendium.a5e.a5e-spells.n61pacii3tptvyue"
+        }
+      }
+    },
+    {
+      "_id": "wKenNB1Z3awJ3ZTj",
+      "name": "Speak with Dead",
+      "type": "spell",
+      "img": "icons/magic/death/skeleton-skull-soul-blue.webp",
+      "data": {
+        "ability": "",
+        "actionOptions": [],
+        "activation": {
+          "cost": 1,
+          "type": "action",
+          "reactionTrigger": ""
+        },
+        "attack": {
+          "bonus": "",
+          "critThreshold": 20,
+          "type": ""
+        },
+        "area": {
+          "shape": "",
+          "size": ""
+        },
+        "check": {
+          "ability": "str"
+        },
+        "damage": [
+          {}
+        ],
+        "description": "<p>You call forth the target's memories, animating it enough to answer 5 questions. The corpse's knowledge is limited: it knows only what it knew in life and cannot learn new information or speak about anything that has occurred since its death. It speaks only in the languages it knew, and is under no compulsion to offer a truthful answer if it has reason not to. Answers might be brief, cryptic, or repetitive.</p><p>This spell does not return a departed soul, nor does it have any effect on an undead corpse, or one without a mouth.</p>",
+        "duration": {
+          "unit": "minute",
+          "value": "10"
+        },
+        "healing": [],
+        "proficient": true,
+        "range": [
+          "touch"
+        ],
+        "save": {
+          "dc": "",
+          "onSave": "",
+          "targetAbility": ""
+        },
+        "source": "",
+        "target": {
+          "quantity": "",
+          "type": "other"
+        },
+        "uses": {
+          "value": 3,
+          "max": 3,
+          "per": "day"
+        },
+        "components": {
+          "vocalized": true,
+          "seen": true,
+          "material": true
+        },
+        "concentration": false,
+        "level": 3,
+        "materials": "burning incense",
+        "materialsConsumed": false,
+        "prepared": false,
+        "ritual": false,
+        "schools": {
+          "primary": "necromancy",
+          "secondary": [
+            "communication",
+            "divine",
+            "knowledge",
+            "utility"
+          ]
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "permission": {
+        "default": 0,
+        "L4gNp7mYB8UoKYzP": 3
+      },
+      "flags": {
+        "exportSource": {
+          "world": "lu-a5e",
+          "system": "a5e",
+          "coreVersion": "9.266",
+          "systemVersion": "0.5.5"
+        },
+        "core": {
+          "sourceId": "Compendium.a5e.a5e-spells.ttir2ps48jg7n5x5"
+        }
+      }
+    },
+    {
+      "_id": "n0SB9BVsBFyg7FO0",
+      "name": "Legend Lore",
+      "type": "spell",
+      "img": "icons/sundries/books/book-open-purple.webp",
+      "data": {
+        "ability": "",
+        "actionOptions": [],
+        "activation": {
+          "cost": 10,
+          "type": "minute",
+          "reactionTrigger": ""
+        },
+        "attack": {
+          "bonus": "",
+          "critThreshold": 20,
+          "type": ""
+        },
+        "area": {
+          "shape": "",
+          "size": ""
+        },
+        "check": {
+          "ability": "str"
+        },
+        "damage": [
+          {}
+        ],
+        "description": "<p>You learn significant information about the target. This could range from the most up-todate research, lore forgotten in old tales, or even previously unknown information. The spell gives you additional, more detailed information if you already have some knowledge of the target. The spell will not return any information for items not of legendary renown.</p><p>The knowledge you gain is always true, but may be obscured by metaphor, poetic language, or verse.</p><p>If you use the spell for a cursed tome, for instance, you may gain knowledge of the dire words spoken by its creator as they brought it into the world.</p><p><strong><em>Cast at Higher Levels.</em></strong> Your intuition surrounding the target is enhanced and you gain advantage on one Investigation check regarding it for each slot level above 6th.</p>",
+        "duration": {
+          "unit": "instantaneous",
+          "value": ""
+        },
+        "healing": [],
+        "proficient": true,
+        "range": [
+          "self"
+        ],
+        "save": {
+          "dc": "",
+          "onSave": "",
+          "targetAbility": ""
+        },
+        "source": "",
+        "target": {
+          "quantity": "",
+          "type": "creatureObject"
+        },
+        "uses": {
+          "value": 3,
+          "max": 3,
+          "per": "day"
+        },
+        "components": {
+          "vocalized": true,
+          "seen": true,
+          "material": true
+        },
+        "concentration": false,
+        "level": 5,
+        "materials": "250 gold of incense consumed by the spell and 4 blank, exquisitely bound books worth at least 50 gold each",
+        "materialsConsumed": false,
+        "prepared": false,
+        "ritual": false,
+        "schools": {
+          "primary": "divination",
+          "secondary": [
+            "arcane",
+            "communication",
+            "knowledge"
+          ]
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "permission": {
+        "default": 0,
+        "L4gNp7mYB8UoKYzP": 3
+      },
+      "flags": {
+        "exportSource": {
+          "world": "lu-a5e",
+          "system": "a5e",
+          "coreVersion": "9.266",
+          "systemVersion": "0.5.5"
+        },
+        "core": {
+          "sourceId": "Compendium.a5e.a5e-spells.j7rev15u3ya8p9z9"
+        }
+      }
+    },
+    {
+      "_id": "p5CxCr0mRQSBprgw",
+      "name": "Create Undead",
+      "type": "spell",
+      "img": "icons/magic/death/skull-trio-badge-purple.webp",
+      "data": {
+        "ability": "",
+        "actionOptions": [],
+        "activation": {
+          "cost": 1,
+          "type": "minute",
+          "reactionTrigger": ""
+        },
+        "attack": {
+          "bonus": "",
+          "critThreshold": 20,
+          "type": ""
+        },
+        "area": {
+          "shape": "",
+          "size": ""
+        },
+        "check": {
+          "ability": "str"
+        },
+        "damage": [
+          {}
+        ],
+        "description": "<p>This spell cannot be cast in sunlight. You reanimate the targets as undead and transform them into ghouls under your control.</p><p>While it is within 120 feet you can use a bonus action to mentally command the undead. When you command multiple undead using this spell, you must give them all the same command. You may decide the action the undead takes and where it moves during its next turn, or you can issue a general command, such as guarding an area. If not given a command, the undead only defends itself. The undead continues to follow a command until its task is complete.</p><p>The undead is under your control for 24 hours, after which it stops obeying any commands. You must cast this spell on the undead before the spell ends to maintain control of it for another 24 hours. Casting the spell in this way reasserts control over up to 3 undead you have animated with this spell, rather than animating a new one.</p><p><strong><em>Cast at Higher Levels.</em></strong> You create or reassert control over one additional ghoul for each slot level above 6th. Alternatively, when using an 8th-level spell slot you create or reassert control over 2 ghasts or wights, or when using a 9th-level spell slot you create or reassert control over 3 ghasts or wights, or 2 mummies. When commanding more than 3 undead they make group attack rolls (see page 454 in Chapter 8: Combat).</p>",
+        "duration": {
+          "unit": "instantaneous",
+          "value": ""
+        },
+        "healing": [],
+        "proficient": true,
+        "range": [
+          "short"
+        ],
+        "save": {
+          "dc": "",
+          "onSave": "",
+          "targetAbility": ""
+        },
+        "source": "",
+        "target": {
+          "quantity": "",
+          "type": "other"
+        },
+        "uses": {
+          "value": 3,
+          "max": 3,
+          "per": "day"
+        },
+        "components": {
+          "vocalized": true,
+          "seen": true,
+          "material": false
+        },
+        "concentration": false,
+        "level": 6,
+        "materials": "each corpse requires a clay pot filled with grave dirt, a clay pot filled with brackish water, and a black onyx stone worth 150 gold",
+        "materialsConsumed": false,
+        "prepared": false,
+        "ritual": false,
+        "schools": {
+          "primary": "necromancy",
+          "secondary": [
+            "arcane",
+            "divine",
+            "undead"
+          ]
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "permission": {
+        "default": 0,
+        "L4gNp7mYB8UoKYzP": 3
+      },
+      "flags": {
+        "exportSource": {
+          "world": "lu-a5e",
+          "system": "a5e",
+          "coreVersion": "9.266",
+          "systemVersion": "0.5.5"
+        },
+        "core": {
+          "sourceId": "Compendium.a5e.a5e-spells.6wny8hgihxo1in0o"
+        }
+      }
+    },
+    {
+      "_id": "p6b0WvxwFxb4nU4t",
+      "name": "Animate Dead",
+      "type": "spell",
+      "img": "icons/magic/death/undead-skeleton-energy-green.webp",
+      "data": {
+        "ability": "",
+        "actionOptions": [],
+        "activation": {
+          "cost": 1,
+          "type": "minute",
+          "reactionTrigger": ""
+        },
+        "attack": {
+          "bonus": "",
+          "critThreshold": 20,
+          "type": ""
+        },
+        "area": {
+          "shape": "",
+          "size": ""
+        },
+        "check": {
+          "ability": "str"
+        },
+        "damage": [
+          {}
+        ],
+        "description": "<p>You animate a mortal's remains to become your undead servant.</p><p>If the spell is cast upon bones you create a skeleton, and if cast upon a corpse you choose to create a skeleton or a zombie. The Narrator has the undead's statistics.</p><p>While it is within 60 feet you can use a bonus action to mentally command the undead. When you command multiple undead using this spell, you must give them all the same command. You may decide the action the undead takes and where it moves during its next turn, or you can issue a general command, such as guarding an area. If not given a command, the undead only defends itself. The undead continues to follow a command until its task is complete.</p><p>The undead is under your control for 24 hours, after which it stops obeying any commands. You must cast this spell on the undead before the spell ends to maintain control of it for another 24 hours.</p><p>Casting the spell in this way reasserts control over up to 4 of your previously-animated undead instead of animating a new one.</p><p><strong><em>Cast at Higher Levels.</em></strong> You create or reassert control over 2 additional undead for each slot level above 3rd. When commanding more than 3 undead they make group attack rolls (see page 454 in Chapter 8: Combat).</p>",
+        "duration": {
+          "unit": "instantaneous",
+          "value": ""
+        },
+        "healing": [],
+        "proficient": true,
+        "range": [
+          "touch"
+        ],
+        "save": {
+          "dc": "",
+          "onSave": "",
+          "targetAbility": ""
+        },
+        "source": "",
+        "target": {
+          "quantity": "",
+          "type": "object"
+        },
+        "uses": {
+          "value": 3,
+          "max": 3,
+          "per": "day"
+        },
+        "components": {
+          "vocalized": true,
+          "seen": true,
+          "material": true
+        },
+        "concentration": false,
+        "level": 3,
+        "materials": "two copper coins",
+        "materialsConsumed": false,
+        "prepared": false,
+        "ritual": false,
+        "schools": {
+          "primary": "necromancy",
+          "secondary": [
+            "necrotic",
+            "summoning",
+            "undead"
+          ]
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "permission": {
+        "default": 0,
+        "L4gNp7mYB8UoKYzP": 3
+      },
+      "flags": {
+        "exportSource": {
+          "world": "lu-a5e",
+          "system": "a5e",
+          "coreVersion": "9.255",
+          "systemVersion": "0.5.6"
+        },
+        "core": {
+          "sourceId": "Compendium.a5e.a5e-spells.wy7uiys83mllqwdb"
+        }
+      }
     }
   ],
   "effects": [],
   "flags": {
     "exportSource": {
-      "world": "a5e-dev",
+      "world": "lu-a5e",
       "system": "a5e",
-      "coreVersion": "9.251",
-      "systemVersion": "0.5.5"
+      "coreVersion": "9.266",
+      "systemVersion": "0.6.0"
+    },
+    "core": {
+      "sourceId": "Compendium.a5e.a5e-monsters.p7lajes14obfzkiz"
+    },
+    "a5e": {
+      "availableSpellLevels": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6"
+      ],
+      "showSpellSlots": false,
+      "showSpellPoints": false,
+      "sheetIsLocked": true
     }
   }
 }
