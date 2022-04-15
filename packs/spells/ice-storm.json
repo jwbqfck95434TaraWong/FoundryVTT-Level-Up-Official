@@ -19,8 +19,8 @@
       "type": ""
     },
     "area": {
-      "shape": "",
-      "size": ""
+      "shape": "cylinder",
+      "size": "20ft radius, 40ft high."
     },
     "check": {
       "ability": "str"
@@ -56,8 +56,8 @@
     },
     "source": "",
     "target": {
-      "quantity": "",
-      "type": "area",
+      "quantity": null,
+      "type": "",
       "shape": "cylinder",
       "size": "20 ft. radius,  40 ft. high"
     },
@@ -89,10 +89,13 @@
   "effects": [],
   "flags": {
     "exportSource": {
-      "world": "lu-a5e",
+      "world": "a5e-compendium-stuff",
       "system": "a5e",
-      "coreVersion": "9.266",
-      "systemVersion": "0.5.5"
+      "coreVersion": "9.268",
+      "systemVersion": "0.6.0"
+    },
+    "core": {
+      "sourceId": "Compendium.a5e.a5e-spells.j4r6vv2k78sxrx2g"
     }
   }
 }
