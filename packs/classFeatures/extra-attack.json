@@ -1,7 +1,7 @@
 {
   "name": "Extra Attack",
   "type": "feature",
-  "img": "icons/skills/melee/strikes-sword-triple-gray.webp",
+  "img": "icons/svg/item-bag.svg",
   "data": {
     "ability": "",
     "actionOptions": [],
@@ -23,17 +23,14 @@
       "ability": "str"
     },
     "damage": [],
-    "description": "<p>Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn. The number of attacks increases to three when you reach 11th level. <br></p>",
+    "description": "<p>At 5th level you can attack twice, instead of once, whenever you take the Attack action on your turn.</p><p><br></p>",
     "duration": {
       "unit": "",
       "value": ""
     },
     "healing": [],
     "proficient": true,
-    "range": {
-      "category": "null",
-      "custom": ""
-    },
+    "range": [],
     "save": {
       "dc": "",
       "onSave": "",
@@ -42,30 +39,25 @@
     "source": "",
     "target": {
       "quantity": "",
-      "type": "",
-      "shape": "",
-      "size": ""
+      "type": ""
     },
     "uses": {
       "value": null,
       "max": "",
       "per": null
     },
-    "featureType": ""
+    "featureType": "class"
   },
   "effects": [],
   "flags": {
     "core": {
-      "sourceId": "Item.QHe88tPDdkwlp9Zm"
-    },
-    "cf": {
-      "id": "temp_3fv9p2459v"
+      "sourceId": "Item.zbY5ZoZ3yuhxbSuD"
     },
     "exportSource": {
-      "world": "kingdoms-a5e",
+      "world": "red-hand",
       "system": "a5e",
-      "coreVersion": "9.249",
-      "systemVersion": "0.5.5"
+      "coreVersion": "9.266",
+      "systemVersion": "0.6.0"
     }
   }
 }
