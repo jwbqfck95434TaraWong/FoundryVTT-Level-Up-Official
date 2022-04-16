@@ -23,7 +23,7 @@
       "ability": "str"
     },
     "damage": [],
-    "description": "<p>Starting at 9th level, when you hide a weapon or small object on your person, you make a Sleight of Hand check with advantage to set the DC for finding it.</p>",
+    "description": "<p>At 18th level, choose one of the following.</p><h4><strong>&nbsp;&nbsp; Dig Deeper</strong></h4><h4><strong>&nbsp;&nbsp; Reach Further</strong></h4>",
     "duration": {
       "unit": "",
       "value": ""
@@ -51,13 +51,14 @@
   "effects": [],
   "flags": {
     "core": {
-      "sourceId": "Item.Q5O8VQZuJSM5VDFx"
+      "sourceId": "Item.Dacyo7p46nI5Spoq"
     },
+    "cf": null,
     "exportSource": {
-      "world": "red-hand",
+      "world": "kingdoms-a5e",
       "system": "a5e",
-      "coreVersion": "9.266",
-      "systemVersion": "0.6.0"
+      "coreVersion": "9.249",
+      "systemVersion": "0.5.5"
     }
   }
 }

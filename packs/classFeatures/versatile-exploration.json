@@ -23,7 +23,7 @@
       "ability": "str"
     },
     "damage": [],
-    "description": "<p>Beginning at 3rd level, whenever you learn a new developed talent, you can instead choose from fighter soldiering knacks.</p>",
+    "description": "<p>Also at 6th level, whenever you learn a new lesson of war or replace an existing one, you can instead choose from the fighter's Soldiering Knacks.</p>",
     "duration": {
       "unit": "",
       "value": ""
@@ -51,7 +51,7 @@
       "max": "",
       "per": null
     },
-    "featureType": "class"
+    "featureType": ""
   },
   "effects": [],
   "flags": {
