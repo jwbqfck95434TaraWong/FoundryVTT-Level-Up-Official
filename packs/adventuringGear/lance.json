@@ -1,0 +1,77 @@
+{
+  "name": "Lance",
+  "type": "object",
+  "img": "icons/weapons/polearms/spear-flared-gold.webp",
+  "data": {
+    "ability": "",
+    "actionOptions": [],
+    "activation": {
+      "cost": "",
+      "type": "",
+      "reactionTrigger": ""
+    },
+    "attack": {
+      "bonus": "",
+      "critThreshold": 20,
+      "type": ""
+    },
+    "area": {
+      "shape": "",
+      "size": ""
+    },
+    "check": {
+      "ability": "str"
+    },
+    "damage": [],
+    "description": "<p><em>Defensive (Medium), Reach</em></p><hr class=\"a5e-rule u-my-md\"><p>You have disadvantage when you use a lance to attack a target within 5 feet of you. If you are not mounted, you must use two hands to wield the lance.</p><p></p>",
+    "duration": {
+      "unit": "",
+      "value": ""
+    },
+    "healing": [],
+    "proficient": true,
+    "range": [],
+    "save": {
+      "dc": "",
+      "onSave": "",
+      "targetAbility": ""
+    },
+    "source": "",
+    "target": {
+      "quantity": "",
+      "type": ""
+    },
+    "uses": {
+      "value": null,
+      "max": "",
+      "per": null
+    },
+    "ammunitionProperties": [],
+    "armorCategory": "",
+    "armorProperties": [],
+    "attuned": false,
+    "bulky": false,
+    "equipped": false,
+    "materialProperties": [],
+    "objectType": "",
+    "plotItem": false,
+    "price": 0,
+    "quantity": 1,
+    "rarity": "common",
+    "requiresAttunement": false,
+    "weaponProperties": [],
+    "weight": 0
+  },
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.world.weapons.InOCMcd5uUmTuApt"
+    },
+    "exportSource": {
+      "world": "lu-a5e",
+      "system": "a5e",
+      "coreVersion": "9.269",
+      "systemVersion": "0.6.3"
+    }
+  }
+}
