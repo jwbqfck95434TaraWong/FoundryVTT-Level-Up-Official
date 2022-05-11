@@ -80,6 +80,7 @@
     },
     "skills": {
       "acr": {
+        "ability": "dex",
         "value": 0,
         "proficient": false,
         "specialties": [],
@@ -91,6 +92,7 @@
         }
       },
       "ani": {
+        "ability": "wis",
         "value": 0,
         "proficient": false,
         "specialties": [],
@@ -102,6 +104,7 @@
         }
       },
       "arc": {
+        "ability": "int",
         "value": 0,
         "proficient": false,
         "specialties": [],
@@ -113,6 +116,7 @@
         }
       },
       "ath": {
+        "ability": "str",
         "value": 0,
         "proficient": false,
         "specialties": [],
@@ -124,6 +128,7 @@
         }
       },
       "cul": {
+        "ability": "int",
         "value": 0,
         "proficient": false,
         "specialties": [],
@@ -135,6 +140,7 @@
         }
       },
       "dec": {
+        "ability": "cha",
         "value": 0,
         "proficient": false,
         "specialties": [],
@@ -146,6 +152,7 @@
         }
       },
       "eng": {
+        "ability": "int",
         "value": 0,
         "proficient": false,
         "specialties": [],
@@ -157,6 +164,7 @@
         }
       },
       "his": {
+        "ability": "int",
         "value": 0,
         "proficient": false,
         "specialties": [],
@@ -168,6 +176,7 @@
         }
       },
       "ins": {
+        "ability": "wis",
         "value": 0,
         "proficient": false,
         "specialties": [],
@@ -179,6 +188,7 @@
         }
       },
       "itm": {
+        "ability": "cha",
         "value": 0,
         "proficient": false,
         "specialties": [],
@@ -190,6 +200,7 @@
         }
       },
       "inv": {
+        "ability": "int",
         "value": 0,
         "proficient": false,
         "specialties": [],
@@ -201,6 +212,7 @@
         }
       },
       "med": {
+        "ability": "wis",
         "value": 0,
         "proficient": false,
         "specialties": [],
@@ -212,6 +224,7 @@
         }
       },
       "nat": {
+        "ability": "int",
         "value": 0,
         "proficient": false,
         "specialties": [],
@@ -223,6 +236,7 @@
         }
       },
       "prc": {
+        "ability": "wis",
         "value": 0,
         "proficient": true,
         "specialties": [],
@@ -234,6 +248,7 @@
         }
       },
       "prf": {
+        "ability": "cha",
         "value": 0,
         "proficient": false,
         "specialties": [],
@@ -245,6 +260,7 @@
         }
       },
       "per": {
+        "ability": "wis",
         "value": 0,
         "proficient": false,
         "specialties": [],
@@ -256,6 +272,7 @@
         }
       },
       "rel": {
+        "ability": "int",
         "value": 0,
         "proficient": false,
         "specialties": [],
@@ -267,6 +284,7 @@
         }
       },
       "slt": {
+        "ability": "dex",
         "value": 0,
         "proficient": false,
         "specialties": [],
@@ -278,6 +296,7 @@
         }
       },
       "ste": {
+        "ability": "dex",
         "value": 0,
         "proficient": true,
         "specialties": [],
@@ -289,6 +308,7 @@
         }
       },
       "sur": {
+        "ability": "wis",
         "value": 0,
         "proficient": false,
         "specialties": [],
@@ -349,7 +369,7 @@
       }
     },
     "attributes": {
-      "ac": 10,
+      "ac": 13,
       "death": {
         "success": 0,
         "failure": 0
@@ -378,6 +398,10 @@
           "total": 0
         },
         "d4": {
+          "current": 0,
+          "total": 0
+        },
+        "d20": {
           "current": 0,
           "total": 0
         }
@@ -424,7 +448,7 @@
       "cp": 0
     },
     "details": {
-      "bio": "",
+      "bio": "<h2><strong>COMBAT</strong></h2><p>The owlbear attacks the closest creature. It retreats if it’s bloodied and not within 5 feet of an enemy.</p><hr class=\"a5e-rule u-my-md\"><h2><strong>LEGENDS AND LORE</strong></h2><p>With an Arcana or Nature check, characters can learn the following:</p><p><strong>DC 10</strong> As their name implies, owlbears are beasts that blend the traits of owls and bears. They are as large as grizzly bears but are (thankfully) flightless.</p><p><strong>DC 15</strong> Owlbears possess the keen eyesight of owls and a bear’s acute sense of smell.</p><p><strong>DC 20</strong> Fiercely territorial, owlbears grow increasingly aggressive as they age.</p><p><strong>DC 25 </strong>While owlbears&nbsp;are commonly known as 'owlbears', the correct term is 'bear-owl'.</p><hr class=\"a5e-rule u-my-md\"><h2><strong>DESCRIPTION</strong></h2><p>The most ill-tempered and territorial owlbears live and hunt alone rather than with others of their kind. Despite the fact that most owlbears live in family groups, owlbear recluses are more frequently encountered, since they’re aggressive enough to attack armed groups.</p><hr class=\"a5e-rule u-my-md\"><h2><strong>BEHAVIOR</strong></h2><p>1 Advancing towards a wounded humanoid, perhaps a scout or warrior</p><p>2 Attacks on sight, hooting wildly</p><p>3 Tracking you</p><p>4 In its dark cave lair</p><p>5 Ignoring you, devouring a kill (perhaps a bear or humanoid)</p><p>6 Avoids you unless provoked</p><hr class=\"a5e-rule u-my-md\"><h2><strong>SIGNS</strong></h2><p>1 A distant, inhuman screech or hoot</p><p>2 Littered bones, both animal and humanoid</p><p>3 DC 13 Perception check: bear-like pawprints</p><p>4 Trees gouged with claw marks</p><p>5 Melon-sized owl pellets containing bones</p><p>6 Large bloody feathers trampled beneath clawed pawprints</p><hr class=\"a5e-rule u-my-md\"><h2><strong>ENCOUNTERS</strong></h2><p>Owlbears most commonly inhabit mountains and forests, both on the Material Plane and in the land of Faerie. White-feathered owlbears range in snowy environments.</p><p><strong>CR 3–4</strong> owlbear</p><p><strong>Treasure</strong> 50 gp, saddle fitted for an owlbear (75 gp), skeleton wearing spurred <em>boots of the winterlands</em></p><p><strong>CR 5–10</strong> owlbear recluse; 2 or 3 owlbears; 2 or 3 owlbears with owlbear cub (statistics of a black bear)</p><p><strong>Treasure</strong> cart containing 200 gp, 800 sp, spices (300 gp), furs (150 gp)</p><hr class=\"a5e-rule u-my-md\"><h2><strong>MONSTER TYPE DESCRIPTION</strong></h2><p>Monstrosities are magical beings usually native to the Material Plane. Some monstrosities combine the features of beasts and humanoids, like centaurs. Others have bizarre or unnatural appearances, like many-tentacled ropers. Monstrosities could only arise in a world suffused with magic.</p>",
       "creatureTypes": [
         "monstrosity"
       ],
@@ -522,238 +546,6 @@
   },
   "items": [
     {
-      "_id": "a2mrN5GSyeiVKczj",
-      "name": "Beak",
-      "type": "object",
-      "img": "icons/svg/item-bag.svg",
-      "data": {
-        "ability": "str",
-        "actionOptions": [
-          "attack",
-          "damage"
-        ],
-        "activation": {
-          "cost": 1,
-          "type": "action",
-          "reactionTrigger": ""
-        },
-        "attack": {
-          "bonus": "",
-          "critThreshold": "20",
-          "type": "meleeWeaponAttack"
-        },
-        "area": {
-          "shape": "",
-          "size": ""
-        },
-        "check": {
-          "ability": "str"
-        },
-        "damage": [
-          {
-            "canCrit": true,
-            "damageType": "piercing",
-            "formula": "1d10+4",
-            "name": "Beak"
-          }
-        ],
-        "description": "",
-        "duration": {
-          "unit": "instantaneous",
-          "value": ""
-        },
-        "healing": [],
-        "proficient": true,
-        "range": [
-          "touch"
-        ],
-        "save": {
-          "dc": "",
-          "onSave": "",
-          "targetAbility": ""
-        },
-        "source": "",
-        "target": {
-          "quantity": 1,
-          "type": "creature"
-        },
-        "uses": {
-          "value": null,
-          "max": "",
-          "per": null
-        },
-        "ammunitionProperties": [],
-        "armorCategory": "",
-        "armorProperties": [],
-        "attuned": false,
-        "bulky": false,
-        "equipped": false,
-        "materialProperties": [],
-        "objectType": "weapon",
-        "plotItem": false,
-        "price": 0,
-        "quantity": 1,
-        "rarity": "common",
-        "requiresAttunement": false,
-        "weaponProperties": [],
-        "weight": 0
-      },
-      "effects": [],
-      "folder": null,
-      "sort": 0,
-      "permission": {
-        "default": 0,
-        "axQjTRP7Ewd9xrAh": 3
-      },
-      "flags": {}
-    },
-    {
-      "_id": "MijIyyxR5hJH6uyn",
-      "name": "Claws",
-      "type": "object",
-      "img": "icons/svg/item-bag.svg",
-      "data": {
-        "ability": "str",
-        "actionOptions": [
-          "attack",
-          "damage"
-        ],
-        "activation": {
-          "cost": 1,
-          "type": "action",
-          "reactionTrigger": ""
-        },
-        "attack": {
-          "bonus": "",
-          "critThreshold": "20",
-          "type": "meleeWeaponAttack"
-        },
-        "area": {
-          "shape": "",
-          "size": ""
-        },
-        "check": {
-          "ability": "str"
-        },
-        "damage": [
-          {
-            "canCrit": true,
-            "damageType": "slashing",
-            "formula": "2d8 + 4",
-            "name": "Claws"
-          }
-        ],
-        "description": "",
-        "duration": {
-          "unit": "instantaneous",
-          "value": ""
-        },
-        "healing": [],
-        "proficient": true,
-        "range": [
-          "touch"
-        ],
-        "save": {
-          "dc": "",
-          "onSave": "",
-          "targetAbility": ""
-        },
-        "source": "",
-        "target": {
-          "quantity": 1,
-          "type": "creature"
-        },
-        "uses": {
-          "value": null,
-          "max": "",
-          "per": null
-        },
-        "ammunitionProperties": [],
-        "armorCategory": "",
-        "armorProperties": [],
-        "attuned": false,
-        "bulky": false,
-        "equipped": false,
-        "materialProperties": [],
-        "objectType": "weapon",
-        "plotItem": false,
-        "price": 0,
-        "quantity": 1,
-        "rarity": "common",
-        "requiresAttunement": false,
-        "weaponProperties": [],
-        "weight": 0
-      },
-      "effects": [],
-      "folder": null,
-      "sort": 0,
-      "permission": {
-        "default": 0,
-        "axQjTRP7Ewd9xrAh": 3
-      },
-      "flags": {}
-    },
-    {
-      "_id": "30DGumefMHmUap4f",
-      "name": "Multiattack (Action)",
-      "type": "feature",
-      "img": "icons/svg/item-bag.svg",
-      "data": {
-        "ability": "",
-        "actionOptions": [],
-        "activation": {
-          "cost": "",
-          "type": "",
-          "reactionTrigger": ""
-        },
-        "attack": {
-          "bonus": "",
-          "critThreshold": 20,
-          "type": ""
-        },
-        "area": {
-          "shape": "",
-          "size": ""
-        },
-        "check": {
-          "ability": "str"
-        },
-        "damage": [],
-        "description": "<p>The owlbear attacks with its beak and claws.</p>",
-        "duration": {
-          "unit": "",
-          "value": ""
-        },
-        "healing": [],
-        "proficient": true,
-        "range": [],
-        "save": {
-          "dc": "",
-          "onSave": "",
-          "targetAbility": ""
-        },
-        "source": "",
-        "target": {
-          "quantity": "",
-          "type": ""
-        },
-        "uses": {
-          "value": null,
-          "max": "",
-          "per": null
-        },
-        "featureType": ""
-      },
-      "effects": [],
-      "folder": null,
-      "sort": 0,
-      "permission": {
-        "default": 0,
-        "axQjTRP7Ewd9xrAh": 3
-      },
-      "flags": {}
-    },
-    {
       "_id": "o4hAxTJ22WDUzb9O",
       "name": "Keen Sight and Smell",
       "type": "feature",
@@ -812,6 +604,223 @@
         "axQjTRP7Ewd9xrAh": 3
       },
       "flags": {}
+    },
+    {
+      "_id": "84xoBvp8WgEoDyX9",
+      "name": "Multiattack",
+      "type": "feature",
+      "img": "icons/svg/item-bag.svg",
+      "data": {
+        "ability": "",
+        "actionOptions": [],
+        "activation": {
+          "cost": "",
+          "type": "",
+          "reactionTrigger": ""
+        },
+        "attack": {
+          "bonus": "",
+          "critThreshold": 20,
+          "type": ""
+        },
+        "area": {
+          "shape": "",
+          "size": ""
+        },
+        "check": {
+          "ability": "str"
+        },
+        "damage": [],
+        "description": "<p>The owlbear attacks with its beak and claws.</p>",
+        "duration": {
+          "unit": "",
+          "value": ""
+        },
+        "healing": [],
+        "proficient": true,
+        "range": [],
+        "save": {
+          "dc": "",
+          "onSave": "",
+          "targetAbility": ""
+        },
+        "source": "",
+        "target": {
+          "quantity": "",
+          "type": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null
+        },
+        "featureType": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "permission": {
+        "default": 0,
+        "axQjTRP7Ewd9xrAh": 3,
+        "BtwuYOcO3SacvRPO": 3
+      },
+      "flags": {
+        "core": {
+          "sourceId": "Item.30DGumefMHmUap4f"
+        }
+      }
+    },
+    {
+      "_id": "Jvu9VNMX1gBlRLTl",
+      "name": "Beak",
+      "type": "feature",
+      "img": "icons/svg/item-bag.svg",
+      "data": {
+        "ability": "default",
+        "actionOptions": [
+          "attack",
+          "damage"
+        ],
+        "activation": {
+          "cost": 1,
+          "type": "action",
+          "reactionTrigger": ""
+        },
+        "attack": {
+          "bonus": "",
+          "critThreshold": "20",
+          "type": "meleeWeaponAttack"
+        },
+        "area": {
+          "shape": "",
+          "size": ""
+        },
+        "check": {
+          "ability": "str"
+        },
+        "damage": [
+          {
+            "canCrit": true,
+            "damageType": "piercing",
+            "formula": "1d10 + @mod",
+            "name": ""
+          }
+        ],
+        "description": "",
+        "duration": {
+          "unit": "",
+          "value": ""
+        },
+        "healing": [],
+        "proficient": true,
+        "range": [
+          "5ft."
+        ],
+        "save": {
+          "dc": "",
+          "onSave": "",
+          "targetAbility": ""
+        },
+        "source": "",
+        "target": {
+          "quantity": 1,
+          "type": "creature"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null
+        },
+        "featureType": "naturalWeapon"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "permission": {
+        "default": 0,
+        "BtwuYOcO3SacvRPO": 3
+      },
+      "flags": {
+        "core": {
+          "sourceId": "Item.UAM2XxcMyjhy80Ch"
+        }
+      }
+    },
+    {
+      "_id": "EsovOtmVwdTnw0vN",
+      "name": "Claws",
+      "type": "feature",
+      "img": "icons/svg/item-bag.svg",
+      "data": {
+        "ability": "default",
+        "actionOptions": [
+          "attack",
+          "damage"
+        ],
+        "activation": {
+          "cost": 1,
+          "type": "action",
+          "reactionTrigger": ""
+        },
+        "attack": {
+          "bonus": "",
+          "critThreshold": "20",
+          "type": "meleeWeaponAttack"
+        },
+        "area": {
+          "shape": "",
+          "size": ""
+        },
+        "check": {
+          "ability": "str"
+        },
+        "damage": [
+          {
+            "canCrit": true,
+            "damageType": "slashing",
+            "formula": "2d8 + @mod",
+            "name": ""
+          }
+        ],
+        "description": "",
+        "duration": {
+          "unit": "",
+          "value": ""
+        },
+        "healing": [],
+        "proficient": true,
+        "range": [
+          "5ft."
+        ],
+        "save": {
+          "dc": "",
+          "onSave": "",
+          "targetAbility": ""
+        },
+        "source": "",
+        "target": {
+          "quantity": 1,
+          "type": "creature"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null
+        },
+        "featureType": "naturalWeapon"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "permission": {
+        "default": 0,
+        "BtwuYOcO3SacvRPO": 3
+      },
+      "flags": {
+        "core": {
+          "sourceId": "Item.IlmlQOtwEYRQ1yck"
+        }
+      }
     }
   ],
   "effects": [],
@@ -822,7 +831,12 @@
     "scene-packer": {
       "sourceId": "Compendium.world.export1.jhXSTMhnKY4GMPDe",
       "hash": "93cf45e50a345c87f617eb85710bac66a1f73b6f"
+    },
+    "exportSource": {
+      "world": "a5e-compendium-stuff",
+      "system": "a5e",
+      "coreVersion": "9.269",
+      "systemVersion": "0.6.5"
     }
-  },
-  "_id": "jhXSTMhnKY4GMPDe"
+  }
 }
