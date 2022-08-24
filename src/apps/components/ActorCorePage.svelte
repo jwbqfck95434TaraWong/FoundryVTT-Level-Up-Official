@@ -5,6 +5,7 @@
     import ItemWrapper from "./item/ItemWrapper.svelte";
 
     const actor = getContext("actor");
+    const { favorites } = actor;
 </script>
 
 <header class="section-header">
@@ -16,7 +17,7 @@
 </header>
 
 <ul class="items-container">
-    {#each [...actor.favorites] as item}
+    {#each [...$favorites] as item}
         <ItemWrapper>
             <img class="item-image" src={item.img} alt={item.name} />
             {item.name}
