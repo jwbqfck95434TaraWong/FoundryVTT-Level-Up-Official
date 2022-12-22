@@ -7,7 +7,7 @@
 
   const item = getContext("item");
 
-  let editMode = true;
+  let editMode = false;
 
   function toggleEditMode() {
     editMode = !editMode;
@@ -54,7 +54,7 @@
   {:else}
     <dl class="a5e-box u-flex u-flex-col u-gap-sm u-m-0 u-p-md u-text-sm">
       <div class="u-flex u-gap-md">
-        <dt class="u-text-bold">{localize("A5E.MaterialProperties")}:</dt>
+        <dt class="u-text-bold">{localize("A5E.WeaponProperties")}:</dt>
         <dd class="u-m-0 u-p-0">
           {#if $item.system.weaponProperties.length}
             <ul
