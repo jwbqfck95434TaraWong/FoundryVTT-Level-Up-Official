@@ -30,7 +30,7 @@
 </div>
 
 <div class="field-group">
-  <h3 class="field-group__heading">Ability Check Type</h3>
+  <h3 class="field-group__heading">{localize("A5E.ItemAbilityCheckType")}</h3>
 
   <div class="option-list">
     <input
