@@ -8,7 +8,7 @@ import MovementConfigComponent from '../MovementConfigDialog.svelte';
 export default class MovementConfigDialog extends TJSDialog {
   constructor(actor) {
     super({
-      title: 'Initiative Config',
+      title: 'Movement Config',
       content: {
         class: MovementConfigComponent,
         props: { actor }

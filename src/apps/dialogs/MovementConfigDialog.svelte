@@ -3,10 +3,7 @@
     import { localize } from "@typhonjs-fvtt/runtime/svelte/helper";
 
     import FormSection from "../components/FormSection.svelte";
-    import NavigationBar from "../components/navigation/NavigationBar.svelte";
-    import RadioGroup from "../components/RadioGroup.svelte";
 
-    import prepareExpertiseDiceOptions from "../handlers/prepareExpertiseDiceOptions";
     import updateDocumentDataFromField from "../utils/updateDocumentDataFromField";
 
     export let { actor, appId } = getContext("external").application;
