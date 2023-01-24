@@ -14,7 +14,7 @@
         heading="A5E.ArmorProficiencies"
         options={defaultProficiencies}
         selected={actorProficiencies}
-        name="system.proficiencies.languages"
+        name="system.proficiencies.armor"
         document={actor}
     />
 </main>
