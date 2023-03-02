@@ -21,7 +21,7 @@
     const tabs = [
         {
             name: "description",
-            label: localize("A5E.Description"),
+            label: "A5E.Description",
             component: ItemDescriptionTab,
         },
         {
