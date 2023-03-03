@@ -21,7 +21,7 @@
     const tabs = [
         {
             name: "description",
-            label: localize("A5E.Description"),
+            label: "A5E.Description",
             component: ItemDescriptionTab,
         },
         {
@@ -53,5 +53,7 @@
         height: 100%;
         padding: 0.75rem;
         gap: 0.5rem;
+
+        background: rgba(246, 242, 235, 0.5);
     }
 </style>
