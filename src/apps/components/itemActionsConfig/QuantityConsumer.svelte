@@ -83,11 +83,6 @@
                             {/each}
                         </optgroup>
                     {/each}
-                    <!-- {#each actorItems as { name, id } (id)}
-                        <option value={id} selected={consumer.itemId === id}>
-                            {name}
-                        </option>
-                    {/each} -->
                 </select>
             {:else}
                 <p class="a5e-field-group__hint" style="color: #8b6225;">
