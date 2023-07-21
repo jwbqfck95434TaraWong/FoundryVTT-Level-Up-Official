@@ -876,7 +876,8 @@
 		"a5e": {
 			"availableSpellLevels": [],
 			"sheetIsLocked": true,
-			"currentTab": "features"
+			"currentTab": "core",
+			"showSpellTab": false
 		}
 	},
 	"system": {
@@ -1257,7 +1258,7 @@
 		},
 		"attributes": {
 			"ac": {
-				"baseFormula": "12",
+				"baseFormula": "",
 				"value": 0
 			},
 			"death": {
