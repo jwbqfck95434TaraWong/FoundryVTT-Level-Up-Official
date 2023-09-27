@@ -1,0 +1,87 @@
+{
+	"name": "Ancestral Resistance - Tiefling (Planetouched Paragon) (Copy)",
+	"type": "feature",
+	"img": "icons/magic/defensive/shield-barrier-glowing-blue.webp",
+	"effects": [
+		{
+			"icon": "icons/magic/defensive/shield-barrier-glowing-blue.webp",
+			"origin": "Item.hg8J4UxRuGtCow2B",
+			"flags": {
+				"a5e": {
+					"sort": 0,
+					"transferType": "permanent"
+				}
+			},
+			"transfer": false,
+			"name": "Ancestral Resistance (Tiefling)",
+			"_id": "EDwaquh3Z4I3b6Ka",
+			"changes": [
+				{
+					"key": "system.traits.damageImmunities",
+					"value": "[\"fire\"]",
+					"mode": 2,
+					"priority": null
+				},
+				{
+					"key": "system.traits.damageResistances",
+					"value": "[\"fire\"]",
+					"mode": 3,
+					"priority": null
+				}
+			],
+			"disabled": false,
+			"duration": {
+				"startTime": null,
+				"seconds": null,
+				"combat": null,
+				"rounds": null,
+				"turns": null,
+				"startRound": null,
+				"startTurn": null
+			},
+			"description": "",
+			"statuses": []
+		}
+	],
+	"flags": {},
+	"system": {
+		"ac": {
+			"baseFormula": "",
+			"formula": "",
+			"maxDex": 0,
+			"minStr": 0,
+			"mode": 2,
+			"requiresNoShield": false,
+			"requiresUnarmored": false
+		},
+		"actions": {},
+		"description": "<p>Your bloodline makes you immune to a single damage type.</p>\n<p>Tiefling: You gain immunity to fire damage.</p>",
+		"favorite": false,
+		"secretDescription": "",
+		"source": "",
+		"uses": {
+			"value": null,
+			"max": "",
+			"per": null,
+			"recharge": {
+				"formula": "1d6",
+				"threshold": 6
+			}
+		},
+		"schema": {
+			"version": 0.007,
+			"lastMigration": {
+				"version": {
+					"schema": 0.003,
+					"foundry": "11.307",
+					"system": "0.15.0"
+				}
+			}
+		},
+		"concentration": false,
+		"featureType": "heritage",
+		"prerequisite": ""
+	},
+	"folder": "Mu7A6hAQR40aVYww",
+	"_id": "bs4t89bywwin495y"
+}

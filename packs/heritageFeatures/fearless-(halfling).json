@@ -2,7 +2,41 @@
 	"name": "Fearless (Halfling)",
 	"type": "feature",
 	"img": "icons/creatures/abilities/lion-roar-yellow.webp",
-	"effects": [],
+	"effects": [
+		{
+			"icon": "icons/creatures/abilities/lion-roar-yellow.webp",
+			"origin": "Item.PV2wFAGops6eJEkC",
+			"flags": {
+				"a5e": {
+					"sort": 0,
+					"transferType": "permanent"
+				}
+			},
+			"transfer": false,
+			"name": "Fearless",
+			"_id": "lj2fxPIUQJVUt1vl",
+			"changes": [
+				{
+					"key": "system.traits.conditionImmunities",
+					"value": "[\"frightened\"]",
+					"mode": 2,
+					"priority": null
+				}
+			],
+			"disabled": false,
+			"duration": {
+				"startTime": null,
+				"seconds": null,
+				"combat": null,
+				"rounds": null,
+				"turns": null,
+				"startRound": null,
+				"startTurn": null
+			},
+			"description": "",
+			"statuses": []
+		}
+	],
 	"flags": {},
 	"system": {
 		"ac": {
@@ -42,6 +76,6 @@
 		"featureType": "heritage",
 		"prerequisite": ""
 	},
-	"folder": "qLhmOqepc0NCMV8q",
+	"folder": "ZCrvmSz7PIaGO2bh",
 	"_id": "0vpqtserwzohp6ap"
 }
