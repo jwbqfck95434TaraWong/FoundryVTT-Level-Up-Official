@@ -46,7 +46,7 @@
 					"tlHdp4Dy9TvnOfJx": {
 						"canCrit": true,
 						"damageType": "bludgeoning",
-						"formula": "2d6 + @str.mod",
+						"formula": "max(2d6,4) + @str.mod",
 						"name": "",
 						"type": "damage"
 					}
@@ -66,6 +66,10 @@
 				"formula": "1d6",
 				"threshold": 6
 			}
+		},
+		"schema": {
+			"version": null,
+			"lastMigration": null
 		},
 		"ammunitionProperties": [],
 		"armorCategory": "",

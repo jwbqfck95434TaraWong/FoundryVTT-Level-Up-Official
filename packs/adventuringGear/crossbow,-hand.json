@@ -37,7 +37,8 @@
 				"area": {
 					"shape": "",
 					"size": "",
-					"placeTemplate": false
+					"placeTemplate": false,
+					"quantity": 1
 				},
 				"target": {
 					"quantity": 1,
@@ -66,6 +67,59 @@
 						"type": "ammunition"
 					}
 				}
+			},
+			"NyfoWpnfeGLP10At": {
+				"name": "Crossbow, Hand (Off-Hand)",
+				"activation": {
+					"cost": "",
+					"type": "",
+					"reactionTrigger": ""
+				},
+				"duration": {
+					"unit": "",
+					"value": ""
+				},
+				"ranges": {
+					"jPwREz9dJI2uMLtY": {
+						"range": "short"
+					},
+					"lOTRHbWu3K4Fhy7O": {
+						"range": "long"
+					}
+				},
+				"area": {
+					"shape": "",
+					"size": "",
+					"placeTemplate": false,
+					"quantity": 1
+				},
+				"target": {
+					"quantity": 1,
+					"type": "creatureObject"
+				},
+				"rolls": {
+					"t4gqH6KlcO38mSXa": {
+						"bonus": "",
+						"critThreshold": "20",
+						"type": "attack",
+						"attackType": "rangedWeaponAttack",
+						"ability": "default"
+					},
+					"Ep5w88NM8704kD0S": {
+						"canCrit": true,
+						"damageType": "piercing",
+						"formula": "1d6 + min(@dex.mod,0)",
+						"name": "Hand Crossbow",
+						"type": "damage"
+					}
+				},
+				"consumers": {
+					"NUfLuI7GVPvtchwD": {
+						"itemid": "",
+						"quantity": 1,
+						"type": "ammunition"
+					}
+				}
 			}
 		},
 		"description": "<p><em>Dual-Wielding, Loading, Range (30/120)</em></p>",
@@ -80,6 +134,10 @@
 				"formula": "1d6",
 				"threshold": 6
 			}
+		},
+		"schema": {
+			"version": null,
+			"lastMigration": null
 		},
 		"ammunitionProperties": [],
 		"armorCategory": "",
