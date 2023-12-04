@@ -71,7 +71,7 @@
 
     <FormSection>
         <FormSection
-            heading="A5E.BonusFormula"
+            heading="A5E.Formula"
             --background="none"
             --grow="1"
             --direction="column"
@@ -101,7 +101,7 @@
         />
 
         <TagGroup
-            heading="A5E.contexts.abilityTypes"
+            heading="A5E.contexts.checkTypes"
             options={Object.entries(abilityBonusContexts)}
             selected={abilityTypeContext}
             on:updateSelection={({ detail }) => {

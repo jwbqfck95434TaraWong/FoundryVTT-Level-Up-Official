@@ -9,7 +9,7 @@ import AbilityBonusDialog from '../AbilityBonusConfigDialog.svelte';
 export default class AbilityBonusConfigDialog extends TJSDialog {
   constructor(actor, abilityBonusId, options = {}) {
     super({
-      title: `${actor.name} Damage Bonus Configuration`,
+      title: `${actor.name} Ability Bonus Configuration`,
       content: {
         class: AbilityBonusDialog,
         props: { actor: new TJSDocument(actor), abilityBonusId }
