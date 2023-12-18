@@ -2,7 +2,120 @@
 	"name": "Meld Into Stone",
 	"type": "spell",
 	"img": "icons/magic/earth/strike-fist-stone-gray.webp",
-	"effects": [],
+	"effects": [
+		{
+			"icon": "icons/magic/earth/strike-fist-stone-gray.webp",
+			"origin": "Item.rTKRGHhnKb3pfSYm",
+			"flags": {
+				"a5e": {
+					"sort": 0,
+					"transferType": "onUse",
+					"actionId": "GyXrtn6LABpFuWhu",
+					"applyToSelf": true,
+					"duration": {
+						"unit": "hours"
+					}
+				}
+			},
+			"transfer": false,
+			"name": "Meld Into Stone",
+			"_id": "htVmTfcczNtoGlkv",
+			"changes": [
+				{
+					"key": "flags.a5e.effects.statusConditions",
+					"value": "[\"invisible\"]",
+					"mode": 0,
+					"priority": null
+				},
+				{
+					"key": "flags.a5e.effects.rollMode.skillCheck.prc",
+					"value": "-1",
+					"mode": 6,
+					"priority": null
+				}
+			],
+			"disabled": false,
+			"duration": {
+				"startTime": null,
+				"seconds": 28800,
+				"combat": null,
+				"rounds": null,
+				"turns": null,
+				"startRound": null,
+				"startTurn": null
+			},
+			"description": "",
+			"statuses": [
+				"invisible"
+			],
+			"folder": null
+		},
+		{
+			"icon": "icons/magic/earth/strike-fist-stone-gray.webp",
+			"origin": "Item.rTKRGHhnKb3pfSYm",
+			"flags": {
+				"a5e": {
+					"sort": 0,
+					"transferType": "onUse",
+					"actionId": "n5bzFIkX7AeMRwgM",
+					"applyToSelf": true,
+					"duration": {
+						"unit": "hours"
+					}
+				}
+			},
+			"transfer": false,
+			"name": "Meld Into Stone",
+			"_id": "tcfKQGFVAzfz3pr8",
+			"changes": [
+				{
+					"key": "flags.a5e.effects.statusConditions",
+					"value": "[\"invisible\"]",
+					"mode": 0,
+					"priority": null
+				},
+				{
+					"key": "flags.a5e.effects.rollMode.skillCheck.prc",
+					"value": "-1",
+					"mode": 6,
+					"priority": null
+				},
+				{
+					"key": "flags.a5e.effects.rollMode.attack.meleeSpellAttack",
+					"value": "-1",
+					"mode": 6,
+					"priority": null
+				},
+				{
+					"key": "flags.a5e.effects.rollMode.attack.rangedSpellAttack",
+					"value": "-1",
+					"mode": 6,
+					"priority": null
+				},
+				{
+					"key": "flags.a5e.effects.rollMode.attack.rangedWeaponAttack",
+					"value": "-1",
+					"mode": 6,
+					"priority": null
+				}
+			],
+			"disabled": false,
+			"duration": {
+				"startTime": null,
+				"seconds": 28800,
+				"combat": null,
+				"rounds": null,
+				"turns": null,
+				"startRound": null,
+				"startTurn": null
+			},
+			"description": "",
+			"statuses": [
+				"invisible"
+			],
+			"folder": null
+		}
+	],
 	"flags": {},
 	"system": {
 		"actions": {
@@ -25,7 +138,8 @@
 				"area": {
 					"shape": "",
 					"size": "",
-					"placeTemplate": false
+					"placeTemplate": false,
+					"quantity": 1
 				},
 				"target": {
 					"quantity": "",
@@ -37,6 +151,96 @@
 						"spellLevel": 3,
 						"points": 5,
 						"type": "spell"
+					}
+				},
+				"prompts": {
+					"iaJlntGmHcyzU3J0": {
+						"type": "effect",
+						"default": true,
+						"effectId": "htVmTfcczNtoGlkv"
+					}
+				},
+				"rolls": {
+					"BavCmd3xlQP5pxyo": {
+						"type": "damage",
+						"default": false,
+						"canCrit": false,
+						"label": "Target is Damaged",
+						"formula": "6d6",
+						"damageType": "bludgeoning"
+					},
+					"VPr2M8PVKPFpD9i6": {
+						"type": "damage",
+						"default": false,
+						"canCrit": false,
+						"label": "Target is Destroyed or Transmuted",
+						"formula": "50",
+						"damageType": "bludgeoning"
+					}
+				}
+			},
+			"n5bzFIkX7AeMRwgM": {
+				"name": "Meld Into Stone (5th-Level)",
+				"activation": {
+					"cost": 1,
+					"type": "action",
+					"reactionTrigger": ""
+				},
+				"duration": {
+					"unit": "hour",
+					"value": "8"
+				},
+				"ranges": {
+					"YTMubszKCekLtHhg": {
+						"range": "touch"
+					}
+				},
+				"area": {
+					"shape": "",
+					"size": "",
+					"placeTemplate": false,
+					"quantity": 1
+				},
+				"target": {
+					"quantity": "",
+					"type": "object"
+				},
+				"consumers": {
+					"BBd1OFQH5yG4IY3t": {
+						"mode": "variable",
+						"spellLevel": 5,
+						"points": 5,
+						"type": "spell"
+					}
+				},
+				"prompts": {
+					"iaJlntGmHcyzU3J0": {
+						"type": "effect",
+						"default": true,
+						"effectId": "htVmTfcczNtoGlkv"
+					},
+					"OhOdLdG68R5GkXvu": {
+						"type": "effect",
+						"default": true,
+						"effectId": "tcfKQGFVAzfz3pr8"
+					}
+				},
+				"rolls": {
+					"BavCmd3xlQP5pxyo": {
+						"type": "damage",
+						"default": false,
+						"canCrit": false,
+						"label": "Target is Damaged",
+						"formula": "6d6",
+						"damageType": "bludgeoning"
+					},
+					"VPr2M8PVKPFpD9i6": {
+						"type": "damage",
+						"default": false,
+						"canCrit": false,
+						"label": "Target is Destroyed or Transmuted",
+						"formula": "50",
+						"damageType": "bludgeoning"
 					}
 				}
 			}
@@ -53,6 +257,10 @@
 				"formula": "",
 				"threshold": ""
 			}
+		},
+		"schema": {
+			"version": null,
+			"lastMigration": null
 		},
 		"classes": [
 			"druid",
