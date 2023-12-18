@@ -2,7 +2,46 @@
 	"name": "Longstrider",
 	"type": "spell",
 	"img": "icons/skills/movement/feet-winged-boots-brown.webp",
-	"effects": [],
+	"effects": [
+		{
+			"icon": "icons/skills/movement/feet-winged-boots-brown.webp",
+			"origin": "Item.sgkxow4TysGsQMpG",
+			"flags": {
+				"a5e": {
+					"sort": 0,
+					"transferType": "onUse",
+					"actionId": "v558t7RWdhjXf55R",
+					"duration": {
+						"unit": "hours"
+					}
+				}
+			},
+			"transfer": false,
+			"name": "Longstrider",
+			"_id": "0ujFa6ADV3fSQSN3",
+			"changes": [
+				{
+					"key": "system.attributes.movement.walk.distance",
+					"value": "10",
+					"mode": 2,
+					"priority": null
+				}
+			],
+			"disabled": false,
+			"duration": {
+				"startTime": null,
+				"seconds": 3600,
+				"combat": null,
+				"rounds": null,
+				"turns": null,
+				"startRound": null,
+				"startTurn": null
+			},
+			"description": "",
+			"statuses": [],
+			"folder": null
+		}
+	],
 	"flags": {},
 	"system": {
 		"actions": {
@@ -28,8 +67,12 @@
 					"placeTemplate": false
 				},
 				"target": {
-					"quantity": "",
-					"type": "creature"
+					"quantity": 1,
+					"type": "creature",
+					"scaling": {
+						"mode": "spellLevel",
+						"formula": "1"
+					}
 				},
 				"consumers": {
 					"Mny4lecXTmqnauWX": {
@@ -37,6 +80,13 @@
 						"spellLevel": 1,
 						"points": 2,
 						"type": "spell"
+					}
+				},
+				"prompts": {
+					"Qt9YjbkewROemVno": {
+						"type": "effect",
+						"default": true,
+						"effectId": "0ujFa6ADV3fSQSN3"
 					}
 				}
 			}
@@ -53,6 +103,10 @@
 				"formula": "",
 				"threshold": ""
 			}
+		},
+		"schema": {
+			"version": null,
+			"lastMigration": null
 		},
 		"classes": [
 			"artificer",

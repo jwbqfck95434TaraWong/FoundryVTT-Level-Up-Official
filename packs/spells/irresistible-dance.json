@@ -2,7 +2,52 @@
 	"name": "Irresistible Dance",
 	"type": "spell",
 	"img": "icons/skills/trades/music-notes-sound-blue.webp",
-	"effects": [],
+	"effects": [
+		{
+			"icon": "icons/skills/trades/music-notes-sound-blue.webp",
+			"origin": "Item.Tn3IJnynHNHS4gJD",
+			"flags": {
+				"a5e": {
+					"sort": 0,
+					"transferType": "onUse",
+					"actionId": "ymYutl44wa5JBERC",
+					"duration": {
+						"unit": "minutes"
+					}
+				}
+			},
+			"transfer": false,
+			"name": "Irresistible Dance",
+			"_id": "T0e2N19TSqmvLOQi",
+			"changes": [
+				{
+					"key": "flags.a5e.effects.rollMode.attack.all",
+					"value": "-1",
+					"mode": 6,
+					"priority": null
+				},
+				{
+					"key": "flags.a5e.effects.rollMode.abilitySave.all",
+					"value": "-1",
+					"mode": 6,
+					"priority": null
+				}
+			],
+			"disabled": false,
+			"duration": {
+				"startTime": null,
+				"seconds": 60,
+				"combat": null,
+				"rounds": null,
+				"turns": null,
+				"startRound": null,
+				"startTurn": null
+			},
+			"description": "<p>At the start of each of its turns, the dancing target must use all of its movement to dance in its space, and it has disadvantage on attack rolls and saving throws. Attacks made against the target have advantage. On each of its turns, the target can use an action to repeat the saving throw, ending the spell on a successful save.</p>",
+			"statuses": [],
+			"folder": null
+		}
+	],
 	"flags": {},
 	"system": {
 		"actions": {
@@ -28,8 +73,12 @@
 					"placeTemplate": false
 				},
 				"target": {
-					"quantity": "",
-					"type": "creature"
+					"quantity": 1,
+					"type": "creature",
+					"scaling": {
+						"mode": "spellLevel",
+						"formula": "1"
+					}
 				},
 				"prompts": {
 					"Es6RbSo2QvYTdQRU": {
@@ -40,6 +89,11 @@
 							"bonus": ""
 						},
 						"type": "savingThrow"
+					},
+					"9TUCL0ALEGHosxFt": {
+						"type": "effect",
+						"default": true,
+						"effectId": "T0e2N19TSqmvLOQi"
 					}
 				},
 				"consumers": {
@@ -64,6 +118,10 @@
 				"formula": "",
 				"threshold": ""
 			}
+		},
+		"schema": {
+			"version": null,
+			"lastMigration": null
 		},
 		"classes": [
 			"bard",

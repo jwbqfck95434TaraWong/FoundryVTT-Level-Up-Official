@@ -26,7 +26,7 @@
 					"shape": "line",
 					"length": "100",
 					"width": "5",
-					"placeTemplate": false
+					"placeTemplate": true
 				},
 				"target": {
 					"quantity": "",
@@ -78,6 +78,10 @@
 				"formula": "",
 				"threshold": ""
 			}
+		},
+		"schema": {
+			"version": null,
+			"lastMigration": null
 		},
 		"classes": [
 			"artificer",
