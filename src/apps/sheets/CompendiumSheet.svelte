@@ -1,119 +1,170 @@
 <svelte:options accessors={true} />
 
 <script>
-    import { getContext, onDestroy } from "svelte";
+    import { getContext, onDestroy, setContext } from "svelte";
 
     import { ApplicationShell } from "#runtime/svelte/component/core";
-    import { TJSDocument } from "#runtime/svelte/store/fvtt/document";
     import { DynMapReducer } from "#runtime/svelte/store/reducer";
     import { TJSInput } from "#standard/component";
 
-    import CompendiumFilters from "../components/CompendiumFilters.svelte";
-    import CompendiumItemList from "../components/CompendiumItemList.svelte";
-    import Spinner from "../components/Spinner.svelte";
+    import GenericDialog from "../dialogs/initializers/GenericDialog";
+
+    import CompendiumFilters from "../components/pages/CompendiumFilters.svelte";
+    import CompendiumItemList from "../components/pages/CompendiumItemList.svelte";
+    import ExportToRollTableDialog from "../dialogs/ExportToRollTableDialog.svelte";
 
     import {
-        addTJSDocumentSearchFilter,
+        addSearchFilter,
         removeSearchFilter,
     } from "../handlers/handleSearchFilter";
 
-    async function getDocuments(docList) {
-        // Sort the documents into alphabetical order
-        docList.sort((a, b) => a.name.localeCompare(b.name));
-
-        const validDocs = new Map();
-
-        // Create a TJSDocument for each document in the compendium. Filter out invalid docs.
-        await Promise.all(
-            docList.map(async ({ _id, uuid }) => {
-                const doc = new TJSDocument();
-                const setSuccessfully = await doc.setFromUUID(uuid);
-
-                if (setSuccessfully) validDocs.set(_id, doc);
-            })
-        );
-
-        return validDocs;
-    }
-
-    export let { compendiumType, document, sheet } =
+    export let { compendiumType, document, filterStore, sheet } =
         getContext("#external").application;
 
     export let elementRoot;
 
-    let reducer = new DynMapReducer();
-    let loading = true;
+    async function exportToRollTable() {
+        // Create a dialog to fetch the name of the roll table
+        let dialog = new GenericDialog(
+            "Export to RollTable",
+            ExportToRollTableDialog,
+        );
 
-    const searchInput = addTJSDocumentSearchFilter(reducer);
+        dialog.render(true);
+        const { rollTableName } = (await dialog.promise) ?? {};
+
+        if (!rollTableName) return;
+
+        const rollTableData = {
+            name: `${rollTableName}`,
+            formula: `1d${[...$reducer].length}`,
+            replacement: true,
+            results: [...$reducer].map((doc, idx) => ({
+                documentCollection: document.metadata.id,
+                documentId: doc._id,
+                img: doc.img,
+                text: doc.name,
+                range: [idx + 1, idx + 1],
+                type: 2,
+                weight: 1,
+            })),
+        };
+
+        RollTable.create(rollTableData);
+    }
+
+    function getDocuments(docList) {
+        // Sort the documents into alphabetical order
+        docList.sort((a, b) => a.name.localeCompare(b.name));
+
+        const validDocs = new Map();
+        docList.forEach((doc) => validDocs.set(doc._id, doc));
+        return validDocs;
+    }
+
+    function handleScroll(scrollPosition) {
+        if (scrollPosition > 80) visibleDocumentCount += 50;
+    }
+
+    let tab = "items";
+    let includeDescriptions = false;
+    let reducer = new DynMapReducer();
+    let visibleDocumentCount = 100;
+
     onDestroy(() => removeSearchFilter(reducer));
 
-    // Fake an async operation in svelte to get around the fact that we can't await in the script tag
-    Promise.resolve(getDocuments([...document.index])).then((docs) => {
-        reducer.setData(docs, true);
-        reducer.index.update();
-        loading = false;
-    });
+    reducer.setData(getDocuments([...document.index]), true);
+
+    $: searchInput = addSearchFilter(reducer, includeDescriptions);
+
+    setContext("collection", document);
+    setContext("filterStore", filterStore);
+    setContext("reducer", reducer);
+
+    const unsubscribe = reducer.subscribe(() => (visibleDocumentCount = 100));
+
+    onDestroy(unsubscribe);
+
+    $: enableGrouping = false;
 </script>
 
 <ApplicationShell bind:elementRoot>
-    <main>
-        <CompendiumFilters {compendiumType} />
-
-        <div class="search-field">
+    <main class="a5efc-main-wrapper">
+        <div class="a5efc-search-field">
             <TJSInput
                 input={searchInput}
                 --tjs-input-placeholder-color="#555"
                 --tjs-input-text-margin="0"
                 --tjs-input-text-width="100%"
             />
+
+            {#if tab === "items"}
+                <button
+                    class="a5efc-filter-button"
+                    class:a5efc-filter-button--active={includeDescriptions}
+                    data-tooltip={includeDescriptions
+                        ? "Exclude item descriptions in search"
+                        : "Include item descriptions in search"}
+                    data-tooltip-direction="UP"
+                    on:click={() =>
+                        (includeDescriptions = !includeDescriptions)}
+                >
+                    <i class="a5efc-filter-button__icon fa-solid fa-book" />
+                </button>
+
+                <button
+                    class="a5efc-filter-button"
+                    class:a5efc-filter-button--active={enableGrouping}
+                    data-tooltip={enableGrouping
+                        ? "Disable grouping of documents"
+                        : "Enable grouping of documents"}
+                    on:click={() => (enableGrouping = !enableGrouping)}
+                >
+                    <i
+                        class="a5efc-filter-button__icon fa-solid fa-bars-staggered"
+                    />
+                </button>
+
+                <button
+                    class="a5efc-filter-button"
+                    data-tooltip="Export {[...$reducer]
+                        .length} Documents to Rolltable"
+                    data-tooltip-direction="UP"
+                    on:click={() => exportToRollTable()}
+                >
+                    <i
+                        class="a5efc-filter-button__icon fa-solid fa-table-list"
+                    />
+                </button>
+            {/if}
+
+            <button
+                class="a5efc-filter-button"
+                class:a5efc-filter-button--active={tab === "filters"}
+                data-tooltip={tab === "items"
+                    ? "Open Filter Page"
+                    : "Close Filter Page"}
+                data-tooltip-direction="UP"
+                on:click={() => {
+                    tab = tab === "items" ? "filters" : "items";
+                }}
+            >
+                <i class="a5efc-filter-button__icon fa-solid fa-filter" />
+            </button>
         </div>
 
-        {#if loading}
-            <div class="spinner-wrapper">
-                <Spinner />
-            </div>
-        {:else}
-            <CompendiumItemList documents={[...$reducer]} {compendiumType} />
+        <svelte:component
+            this={tab === "items" ? CompendiumItemList : CompendiumFilters}
+            documents={[...$reducer].slice(0, visibleDocumentCount)}
+            {compendiumType}
+            {enableGrouping}
+            on:listScrolled={({ detail }) => handleScroll(detail)}
+        />
+
+        {#if tab === "items"}
+            <footer class="a5efc-footer">
+                Showing {[...$reducer].length} of {[...document.index].length} items
+            </footer>
         {/if}
     </main>
 </ApplicationShell>
-
-<style lang="scss">
-    :global(.a5e-compendium-sheet) {
-        min-height: 80vh;
-        max-height: 80vh;
-        min-width: 40rem;
-    }
-
-    :global(.a5e-compendium-sheet .window-content) {
-        padding: 0 !important;
-    }
-
-    .spinner-wrapper {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        grid-area: list;
-        height: 100%;
-        width: 100%;
-    }
-
-    .search-field {
-        grid-area: search;
-    }
-
-    main {
-        display: grid;
-        grid-template-areas:
-            "filters search"
-            "filters list";
-        grid-template-rows: 2rem 1fr;
-        grid-template-columns: 15rem 1fr;
-        column-gap: 0.5rem;
-        height: 100%;
-        padding: 0.5rem;
-        padding-right: 0.25rem;
-        background: rgba(246, 242, 235, 0.5);
-        overflow: hidden;
-    }
-</style>
