@@ -38,6 +38,15 @@
 						"points": 13,
 						"type": "spell"
 					}
+				},
+				"rolls": {
+					"mO4Ik6Vu5vC9ZoVh": {
+						"type": "damage",
+						"default": true,
+						"canCrit": false,
+						"formula": "50",
+						"label": "More Than 100 HP"
+					}
 				}
 			}
 		},
@@ -53,6 +62,10 @@
 				"formula": "",
 				"threshold": ""
 			}
+		},
+		"schema": {
+			"version": null,
+			"lastMigration": null
 		},
 		"classes": [
 			"bard",

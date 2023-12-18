@@ -25,7 +25,9 @@
 				"area": {
 					"shape": "cylinder",
 					"radius": "5",
-					"placeTemplate": true
+					"placeTemplate": true,
+					"height": 40,
+					"quantity": 1
 				},
 				"target": {
 					"quantity": "",
@@ -83,9 +85,33 @@
 					}
 				},
 				"consumers": {}
+			},
+			"f7kqdi3tHzql9oaj": {
+				"name": "Move Moonbeam",
+				"activation": {
+					"type": "action",
+					"cost": 1
+				},
+				"consumers": {},
+				"rolls": {},
+				"prompts": {},
+				"uses": {
+					"value": 0,
+					"max": "",
+					"per": "",
+					"recharge": {
+						"formula": "1d6",
+						"threshold": 6
+					}
+				},
+				"ranges": {
+					"D0rh4uEFj63jmKCs": {
+						"range": "medium"
+					}
+				}
 			}
 		},
-		"description": "<p>A beam of moonlight fills the area with dim light.</p><p>When a creature enters the area for the first time on a turn or begins its turn in the area, it is struck by silver flames and makes a Constitution saving throw, taking 2d10 radiant damage on a failed save, or half as much on a success.</p><p>Shapechangers have disadvantage on this saving throw. On a failed save, a shapechanger is forced to take its original form while within the spell's light.</p><p>On your turn, you may use an action to move the beam 60 feet in any direction.</p><p><strong><em>Cast at Higher Levels.</em></strong> The damage increases by 1d10 for each slot level above 2nd.</p>",
+		"description": "<p>A beam of moonlight fills the area with dim light.&nbsp;When a creature enters the area for the first time on a turn or begins its turn in the area, it is struck by silver flames and makes a Constitution saving throw, taking 2d10 radiant damage on a failed save, or half as much on a success.</p>\n<p>Shapechangers have disadvantage on this saving throw. On a failed save, a shapechanger is forced to take its original form while within the spell's light.</p>\n<p>On your turn, you may use an action to move the beam 60 feet in any direction.</p>\n<p><strong><em>Cast at Higher Levels.</em></strong> The damage increases by 1d10 for each slot level above 2nd.</p>",
 		"favorite": false,
 		"secretDescription": "",
 		"source": "",
@@ -97,6 +123,10 @@
 				"formula": "",
 				"threshold": ""
 			}
+		},
+		"schema": {
+			"version": null,
+			"lastMigration": null
 		},
 		"classes": [
 			"druid"
@@ -110,7 +140,7 @@
 		"level": 2,
 		"materials": "moonseed seeds and a piece of feldspar",
 		"materialsConsumed": false,
-		"prepared": true,
+		"prepared": false,
 		"prerequisite": "",
 		"rare": false,
 		"ritual": false,

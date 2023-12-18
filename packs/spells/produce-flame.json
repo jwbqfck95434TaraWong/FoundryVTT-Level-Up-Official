@@ -2,7 +2,53 @@
 	"name": "Produce Flame",
 	"type": "spell",
 	"img": "icons/magic/fire/flame-burning-hand-white.webp",
-	"effects": [],
+	"effects": [
+		{
+			"icon": "icons/magic/fire/flame-burning-hand-white.webp",
+			"origin": "Item.1kJ3scLUWxgFZJsB",
+			"flags": {
+				"a5e": {
+					"sort": 0,
+					"transferType": "onUse",
+					"actionId": "cEbNoro1kCHgN2YB",
+					"applyToSelf": true,
+					"duration": {
+						"unit": "minutes"
+					}
+				}
+			},
+			"transfer": false,
+			"name": "Flame",
+			"_id": "LbY3RsNhtYbguuXE",
+			"changes": [
+				{
+					"key": "@token.light.bright",
+					"value": "10",
+					"mode": 6,
+					"priority": null
+				},
+				{
+					"key": "@token.light.dim",
+					"value": "20",
+					"mode": 6,
+					"priority": null
+				}
+			],
+			"disabled": false,
+			"duration": {
+				"startTime": null,
+				"seconds": 600,
+				"combat": null,
+				"rounds": null,
+				"turns": null,
+				"startRound": null,
+				"startTurn": null
+			},
+			"description": "",
+			"statuses": [],
+			"folder": null
+		}
+	],
 	"flags": {},
 	"system": {
 		"actions": {
@@ -17,7 +63,11 @@
 					"unit": "minute",
 					"value": "10"
 				},
-				"ranges": {},
+				"ranges": {
+					"cJxo6miEblMucgwt": {
+						"range": "self"
+					}
+				},
 				"area": {
 					"shape": "",
 					"size": "",
@@ -28,7 +78,14 @@
 					"type": "self"
 				},
 				"rolls": {},
-				"consumers": {}
+				"consumers": {},
+				"prompts": {
+					"9mOlZiXqqEdXtKWH": {
+						"type": "effect",
+						"default": true,
+						"effectId": "LbY3RsNhtYbguuXE"
+					}
+				}
 			},
 			"Y1hfvOpZHGQJ8Mn9": {
 				"name": "Fling Flame",
@@ -67,7 +124,8 @@
 						"damageType": "fire"
 					}
 				},
-				"consumers": {}
+				"consumers": {},
+				"prompts": {}
 			}
 		},
 		"description": "<p>You create a flame in your hand which lasts until the spell ends and does no harm to you or your equipment. The flame sheds bright light in a 10-foot radius and dim light for an additional 10 feet.</p><p>The spell ends when you dismiss it, cast it again, or attack with the flame. As part of casting the spell or as an action on a following turn, you can fling the flame at a creature within 30 feet, making a ranged spell attack that deals 1d8 fire damage.</p><p>This spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).</p>",
@@ -82,6 +140,10 @@
 				"formula": "",
 				"threshold": ""
 			}
+		},
+		"schema": {
+			"version": null,
+			"lastMigration": null
 		},
 		"classes": [
 			"artificer",

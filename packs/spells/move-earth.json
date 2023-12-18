@@ -22,14 +22,9 @@
 						"range": "long"
 					}
 				},
-				"area": {
-					"shape": "cube",
-					"width": null,
-					"placeTemplate": false
-				},
 				"target": {
-					"quantity": "",
-					"type": "Area"
+					"quantity": 1,
+					"type": ""
 				},
 				"consumers": {
 					"QSSWNYbB0vBP0IWH": {
@@ -38,10 +33,18 @@
 						"points": 9,
 						"type": "spell"
 					}
+				},
+				"area": {
+					"shape": "wall",
+					"quantity": 1,
+					"placeTemplate": true,
+					"length": 40,
+					"width": 40,
+					"height": 20
 				}
 			}
 		},
-		"description": "<p>You reshape the area, changing its elevation or creating and eliminating holes, walls, and pillars.</p><p>The only limitation is that the elevation change may not exceed half the area's horizontal dimensions.</p><p>For example, affecting a 40-by-40 area allows you to include 20 foot high pillars, holes 20 feet deep, and changes in terrain elevation of 20 feet or less.</p><p>Changes that result in unstable terrain are subject to collapse.</p><p>Changes take 10 minutes to complete, after which you can choose another area to affect. Due to the slow speed of transformation, it is nearly impossible for creatures to be hurt or captured by the spell.</p><p>This spell has no effect on stone, objects crafted from stone, or plants, though these objects will shift based on changes in the area.</p>",
+		"description": "<p>You reshape the area, changing its elevation or creating and eliminating holes, walls, and pillars.&nbsp;The only limitation is that the elevation change may not exceed half the area's horizontal dimensions.&nbsp;For example, affecting a 40-by-40 area allows you to include 20 foot high pillars, holes 20 feet deep, and changes in terrain elevation of 20 feet or less.&nbsp;Changes that result in unstable terrain are subject to collapse.</p>\n<p>Changes take 10 minutes to complete, after which you can choose another area to affect. Due to the slow speed of transformation, it is nearly impossible for creatures to be hurt or captured by the spell.</p>\n<p>This spell has no effect on stone, objects crafted from stone, or plants, though these objects will shift based on changes in the area.</p>",
 		"favorite": false,
 		"secretDescription": "",
 		"source": "",
@@ -53,6 +56,10 @@
 				"formula": "",
 				"threshold": ""
 			}
+		},
+		"schema": {
+			"version": null,
+			"lastMigration": null
 		},
 		"classes": [
 			"druid",
