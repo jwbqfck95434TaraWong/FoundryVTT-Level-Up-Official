@@ -1,8 +1,13 @@
 import BaseGrant from './BaseGrant';
 
 import NumericalGrantConfig from '../../../apps/components/grants/NumericalGrantConfig.svelte';
+import NumericalGrantSelectionDialog from '../../../apps/components/grants/NumericalGrantSelectionDialog.svelte';
+
+import { getMovementBonusContext } from '../../actor/Contexts';
 
 export default class MovementGrant extends BaseGrant {
+  #component = NumericalGrantSelectionDialog;
+
   #configComponent = NumericalGrantConfig;
 
   #type = 'movement';
@@ -12,57 +17,80 @@ export default class MovementGrant extends BaseGrant {
 
     return this.mergeSchema(super.defineSchema(), {
       grantType: new fields.StringField({ required: true, initial: 'movement' }),
-      movementMode: new fields.StringField({ required: true, initial: 'walk' }),
-      ranges: new fields.SchemaField({
-        base: new fields.SchemaField({
-          distance: new fields.NumberField(
-            { required: true, initial: 0, integer: true }
-          ),
-          unit: new fields.StringField({ required: true, initial: 'feet' })
-        }),
-        bonus: new fields.SchemaField({
-          distance: new fields.NumberField(
-            { required: true, initial: 0, integer: true }
-          ),
-          unit: new fields.StringField({ required: true, initial: 'feet' })
-        })
-      })
+      movementTypes: new fields.SchemaField({
+        base: new fields.ArrayField(
+          new fields.StringField({ required: true, initial: '' }),
+          { required: true, initial: [] }
+        ),
+        options: new fields.ArrayField(
+          new fields.StringField({ required: true, initial: '' }),
+          { required: true, initial: [] }
+        ),
+        total: new fields.NumberField({ required: true, initial: 0, integer: true })
+      }),
+      bonus: new fields.StringField({ required: true, initial: '' }),
+      unit: new fields.StringField({ required: true, initial: 'feet' }),
+      context: new fields.SchemaField(getMovementBonusContext('grant')),
+      label: new fields.StringField({ required: true, initial: 'New Movement Grant' })
     });
   }
 
-  override async applyGrant(actor: typeof Actor): Promise<void> {
-    if (!actor) return;
+  getApplyData(actor: any, data: any) {
+    if (!actor) return {};
 
     const bonusId = foundry.utils.randomID();
     const bonus = {
-      context: this.context,
+      context: {
+        movementTypes: data?.selected ?? this.movementTypes.base ?? [],
+        ...this.context
+      },
       formula: this.bonus,
-      label: this.label ?? this.parent?.name ?? 'Movement Grant',
-      default: this.default ?? true,
-      img: this.img ?? this?.parent?.img
+      unit: this.unit || 'feet',
+      label: this.label || this.parent?.name || 'Movement Grant',
+      img: this.img || this?.parent?.img
     };
 
     const grantData = {
       itemUuid: this.parent.uuid,
       grantId: this._id,
       bonusId,
-      type: 'movement'
+      type: this.#type
     };
 
-    await actor.update({
+    return {
       [`system.bonuses.movement.${bonusId}`]: bonus,
       'system.grants': {
         ...actor.system.grants,
-        [foundry.utils.randomID()]: grantData
+        [this._id]: grantData
       }
-    });
+    };
+  }
+
+  getSelectionComponent() {
+    return this.#component;
+  }
+
+  getSelectionComponentProps(data: Record<string, any>) {
+    return {
+      base: data?.selected ?? this.movementTypes.base ?? [],
+      bonus: this.bonus,
+      choices: this.movementTypes.options ?? [],
+      configObject: CONFIG.A5E.movementAbbreviations,
+      count: this.movementTypes.total,
+      unit: this.unit,
+      heading: 'Movement Grant Selection'
+    };
+  }
+
+  requiresConfig() {
+    return this.movementTypes.length !== this.movementTypes.total;
   }
 
   override async configureGrant() {
     const dialogData = {
-      document: this.parent,
+      document: this?.parent,
       grantId: this._id,
-      grantType: this.#type
+      grantType: 'movement'
     };
 
     super.configureGrant(
