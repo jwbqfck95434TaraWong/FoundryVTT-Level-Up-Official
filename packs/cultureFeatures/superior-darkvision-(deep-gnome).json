@@ -34,7 +34,20 @@
 		},
 		"concentration": false,
 		"featureType": "culture",
-		"grants": {},
+		"grants": {
+			"gAjJi0nZL0Wsi6jt": {
+				"grantType": "senses",
+				"level": 0,
+				"optional": false,
+				"label": "Superior Darkvision",
+				"bonus": "60",
+				"senses": {
+					"base": [
+						"darkvision"
+					]
+				}
+			}
+		},
 		"prerequisite": "",
 		"requiresBloodied": false,
 		"schemaVersion": {

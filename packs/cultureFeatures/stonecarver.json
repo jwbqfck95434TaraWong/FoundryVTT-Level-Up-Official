@@ -33,7 +33,22 @@
 		},
 		"concentration": false,
 		"featureType": "culture",
-		"grants": {},
+		"grants": {
+			"HPLLmyeoxVp8cNf8": {
+				"grantType": "trait",
+				"level": 0,
+				"optional": false,
+				"label": "Stonecarver",
+				"traits": {
+					"base": [
+						"masonsTools"
+					],
+					"options": [],
+					"total": 0,
+					"traitType": "tools"
+				}
+			}
+		},
 		"prerequisite": "",
 		"requiresBloodied": false
 	},
