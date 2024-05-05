@@ -1,7 +1,7 @@
 {
-	"name": "Channel Divinity: Turn Undead",
+	"name": "Chaste",
 	"type": "feature",
-	"img": "icons/svg/item-bag.svg",
+	"img": "icons/magic/life/heart-broken-red.webp",
 	"effects": [],
 	"flags": {},
 	"system": {
@@ -15,42 +15,8 @@
 			"requiresNoShield": false,
 			"requiresUnarmored": false
 		},
-		"actions": {
-			"NqNdWUsmmFa88F9f": {
-				"name": "Channel Divinity: Turn Undead",
-				"activation": {
-					"cost": "",
-					"type": "",
-					"reactionTrigger": ""
-				},
-				"duration": {
-					"unit": "",
-					"value": ""
-				},
-				"area": {
-					"shape": "",
-					"size": "",
-					"placeTemplate": false
-				},
-				"target": {
-					"quantity": "",
-					"type": ""
-				},
-				"prompts": {
-					"CoNb7jN9dnj2MgvS": {
-						"ability": "wis",
-						"onSave": "Not turned",
-						"saveDC": {
-							"type": "custom",
-							"bonus": "8 + @prof + @wis.mod"
-						},
-						"type": "savingThrow"
-					}
-				},
-				"consumers": {}
-			}
-		},
-		"description": "<h4>As an action, you present the holy symbol of your greater entity and speak a divine word, rebuking the undead. Each undead creature within 30 feet that can see or hear you must make a Wisdom saving throw. If the creature fails it is turned for 1 minute or until it takes damage from any source.</h4><h4>A turned creature must use its turns trying to move as far away from you as possible. It cannot willingly move to a space within 30 feet of you. It also cannot take reactions. On its action, it can use only the Dash action or try to escape any effect that prevents it from moving. If there’s nowhere to move, the creature can use the Dodge action.</h4>",
+		"actions": {},
+		"description": "<p>In exchange for forgoing pleasures of the heart and flesh, you are hardened to the persuasions of others. Add your Wisdom modifier to any saving throws made to resist being charmed. You also gain one skill specialty chosen from Insight, Persuasion, or Religion.</p>",
 		"favorite": false,
 		"secretDescription": "",
 		"source": "adventurersGuide",
@@ -65,7 +31,76 @@
 		},
 		"concentration": false,
 		"featureType": "class",
-		"grants": {},
+		"grants": {
+			"6faX2WV1UojG6Vex": {
+				"grantType": "skillSpecialty",
+				"level": 1,
+				"levelType": "character",
+				"optional": true,
+				"label": "Insight Specialty",
+				"specialties": {
+					"base": [],
+					"options": [
+						"detectingLies",
+						"readingEmotions",
+						"sensingMotives"
+					],
+					"total": 1
+				},
+				"skill": "ins",
+				"_id": "6faX2WV1UojG6Vex",
+				"img": ""
+			},
+			"JaiEjMM7afVqteyL": {
+				"grantType": "skillSpecialty",
+				"level": 1,
+				"levelType": "character",
+				"optional": true,
+				"label": "Persuasion Specialty",
+				"specialties": {
+					"base": [],
+					"options": [
+						"bribery",
+						"flattery",
+						"leadership",
+						"negotiation",
+						"peacemaking"
+					],
+					"total": 1
+				},
+				"skill": "per",
+				"_id": "JaiEjMM7afVqteyL",
+				"img": "",
+				"name": "undefined (Copy)"
+			},
+			"fPsMCTXna8ROcwBJ": {
+				"grantType": "skillSpecialty",
+				"level": 1,
+				"levelType": "character",
+				"optional": true,
+				"label": "Religion Specialty",
+				"specialties": {
+					"base": [],
+					"options": [
+						"alignment",
+						"celestials",
+						"cults",
+						"fiends",
+						"gods",
+						"holySymbols",
+						"morality",
+						"prophecy",
+						"relics",
+						"undead"
+					],
+					"total": 1
+				},
+				"skill": "rel",
+				"_id": "JaiEjMM7afVqteyL",
+				"img": "",
+				"name": "undefined (Copy)"
+			}
+		},
 		"prerequisite": "",
 		"requiresBloodied": false,
 		"schemaVersion": {
@@ -77,7 +112,8 @@
 					"system": "0.17.41"
 				}
 			}
-		}
+		},
+		"classes": "cleric"
 	},
 	"folder": null,
 	"_id": "zhuf06durl8bnmh3"
