@@ -31,19 +31,13 @@
 		"concentration": false,
 		"featureType": "culture",
 		"grants": {
-			"bUAa2uTYSW38gOXQ": {
-				"grantType": "proficiency",
-				"level": 0,
-				"optional": true,
-				"label": "Slip Away",
-				"keys": {
-					"base": [
-						"ste"
-					],
-					"options": [],
-					"total": 0
-				},
-				"proficiencyType": "skill"
+			"Nwq4wawmdSja7TRm": {
+				"grantType": "feature",
+				"level": 1,
+				"levelType": "character",
+				"optional": false,
+				"_id": "Nwq4wawmdSja7TRm",
+				"label": "Secluded Options"
 			}
 		},
 		"prerequisite": "",
